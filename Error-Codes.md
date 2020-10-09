@@ -1,6 +1,6 @@
 # Error codes:
 
-| Error Code | Caused by | Fix |
+| Error Code | Caused by | possible fix |
 | --- | --- | --- |
 | ADB100 | ADB is not installed | Download  [adb](https://developer.android.com/studio/releases/platform-tools) or [SideQuest](https://sidequestvr.com/setup-howto) |
 | BMBF100 | Can't access BMBF on your Quest | Start your Quest; Start BMBF; Make sure they PC and Quest are connected to the same wifi network; You've put in the right IP |
