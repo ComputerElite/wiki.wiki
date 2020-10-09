@@ -1,4 +1,5 @@
 # Beat Saber programs
+Please help me to improve the wiki by goint to issues and posting your suggestions.
 ## Programs
 - [QSE (Quest Song Exporter)](https://github.com/ComputerElite/QSE)
 - [QQR (Qosmetics QSaber Replacer)](https://github.com/ComputerElite/QQR)
