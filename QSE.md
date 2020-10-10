@@ -17,7 +17,7 @@
 13. Button to Backup Playlists
 14. drop down menu to choose your Playlist Backup
 15. Button to Restore Playlists
-#### How to
+#### What to do
 ##### Save Songs
 Start Quest Song Exporter.exe. Connect your Quest to you PC. Check "Auto Mode (Quest only)" (adb or SideQuest required). Then click start and wait a few minutes (about 1 - 6). After it has finished it'll let you know how many Songs it zipped.
 
