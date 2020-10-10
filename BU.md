@@ -7,7 +7,7 @@
 3. Uninstall BMBF and BS as well as make Score and Playlist Backups
 4. Download BMBF and Install it
 5. Restore Scores and Playlists
-#### What do do
+#### What to do
 Connect your Quest to your PC via a USB Cable. Then start "BMBF_Updater.exe" and put in your Quests IP. Then click "Uninstall BMBF and BS" and wait until it has finished. Then you run Beat Saber once and Fail a Song. After you did this quit Beat Saber and click "Install BMBF". It'll download the newest BMBF Version and install it. After it has finished you go to the unknown sources on your Quest and launch BMBF. Do everything exactly as mentioned. After you finished modding Beat Saber and tested it you click "Restore Playlists" if you want to restore your old Playlists. If you want to restore your old Scores open Sidequest, click the 9 squares and then "Beat Saber". From there click the reload arrows besides "Backup".
-#### What does it do
+## What does it do
 Download BMBF; Uninstall BMBF and BS; Install BS; Make a Playlist Backup; Pull and Push Scores
