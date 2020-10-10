@@ -1,0 +1,26 @@
+# BBBU [Download](https://github.com/ComputerElite/BMBF-BS-Backup-Utility)
+## How to use
+#### Components
+![](https://github.com/ComputerElite/wiki/blob/main/BBBU/BBBU.png)
+1. Output Box
+2. Box to put in your Quests IP
+3. Box to put in your Backup Name
+4. Backup Button
+5. Check to restore Songs
+6. Check to restore Playlists
+7. Check to restore Scores
+8. Check to restore Mods
+9. Check to restore Replays
+10. Check to restore Sounds
+11. Drop Down menu to select the Backup
+12. Restore Button
+#### How to use
+###### Backup
+Connect your Quest to your PC via a USB Cable and Make Sure BMBF is opened. Then start "BMBF BS Backup Utility.exe" and put in your Quests IP and a Backup Name. Then click "Backup". Wait a few minutes until Everything has finished.
+
+###### Restore
+Connect your Quest to your PC via a USB Cable and Make Sure BMBF is opened. Then start "BMBF BS Backup Utility.exe" and put in your Quests IP. Then Click the Boxes to choose what to restore and select a Backup in the dropdown Menu. After that click "Restore" and wait a few minutes until it has finished.
+## What does it do
+Pull and Push Playlist Covers, Scores, Sounds and Replays; Pull Songs and Mods; Upload Songs, Config and Mods to BMBF; Download Config from BMBF
+## Support
+#### [Error Codes](https://github.com/ComputerElite/wiki/wiki/Error-Codes)
