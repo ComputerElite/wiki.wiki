@@ -1,4 +1,4 @@
-# QQR
+# QQR [Download](https://github.com/ComputerElite/QQR)
 ## How to use
 #### Components
 ![](https://github.com/ComputerElite/wiki/blob/main/QQR/QQR.png)
