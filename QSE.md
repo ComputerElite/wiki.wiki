@@ -1,7 +1,7 @@
 # QSE [Download](https://github.com/ComputerElite/QSE)
 ## How to use
 #### Components
-![](https://github.com/ComputerElite/wiki/blob/main/QSE/QSE.png)
+![](https://github.com/ComputerElite/wiki/blob/main/QSE/QSE2.png)
 1. Output Box
 2. Choose your Source Folder
 3. Shows your Source Folder
@@ -17,6 +17,9 @@
 13. Button to Backup Playlists
 14. drop down menu to choose your Playlist Backup
 15. Button to Restore Playlists
+16. Button to load Playlists
+17. drop down to choose the Playlist to delete
+18. Delete selected Playlist
 #### What to do
 ##### Save Songs
 Start Quest Song Exporter.exe. Connect your Quest to you PC. Check "Auto Mode (Quest only)" (adb or SideQuest required). Then click start and wait a few minutes (about 1 - 6). After it has finished it'll let you know how many Songs it zipped.
@@ -36,7 +39,12 @@ Enter your Quests IP and a Backup name and click "Backup Playlists". The It'll s
 Enter Your Quests IP and then choose the Backup in the drop down menu. Then press Restore Playlists.
 
 **Note: No Songs get restored. Be sure that you have all Songs that you had when you made the Backup.**
+##### How to delete Playlists with the Songs
+Enter your Quests IP nad click "Load Playlists". Then choose the Playlist you want to delete and click "Delete selected Playlists".
+
+
+THIS IS NOT UNDOABLE
 ## What does it do
-Pull Scores; Download and Upload BMBF Config; Overwrite files; Read files;
+Pull Scores; Download and Upload BMBF Config; Overwrite files; Read files; Delete Songs; Delete Playlists
 ## Support
 #### [Error Codes](https://github.com/ComputerElite/wiki/wiki/Error-Codes)
