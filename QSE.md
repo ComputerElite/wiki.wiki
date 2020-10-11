@@ -1,7 +1,7 @@
 # QSE [Download](https://github.com/ComputerElite/QSE)
 ## How to use
 #### Components
-![](https://github.com/ComputerElite/wiki/blob/main/QSE/QSE2.png)
+![](https://github.com/ComputerElite/wiki/blob/6ba5d396a31819bc3829e8dacb74f5ccc5d6f444/QSE/QSE2.png)
 1. Output Box
 2. Choose your Source Folder
 3. Shows your Source Folder
