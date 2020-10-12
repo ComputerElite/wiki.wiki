@@ -1,4 +1,5 @@
 # QQR [Download](https://github.com/ComputerElite/QQR)
+Fix the most common QSaber program
 ## How to use
 #### Components
 ![](https://github.com/ComputerElite/wiki/blob/main/QQR/QQR.png)
