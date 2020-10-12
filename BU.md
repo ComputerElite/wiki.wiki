@@ -1,4 +1,5 @@
 # BU [Download](https://github.com/ComputerElite/BMBF-Updater)
+Update BMBF with minimal afford
 ## How to use
 #### Components
 ![](https://github.com/ComputerElite/wiki/blob/main/BU/BU.png)
