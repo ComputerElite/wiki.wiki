@@ -1,4 +1,5 @@
 # QSE [Download](https://github.com/ComputerElite/QSE)
+A Utility to Backup Songs, Zip them to the right name, make and restore Playlist Backups and Delete Playlists with the Song Files.
 ## How to use
 #### Components
 ![](https://github.com/ComputerElite/wiki/blob/6ba5d396a31819bc3829e8dacb74f5ccc5d6f444/QSE/QSE2.png)
@@ -43,8 +44,12 @@ Enter Your Quests IP and then choose the Backup in the drop down menu. Then pres
 Enter your Quests IP nad click "Load Playlists". Then choose the Playlist you want to delete and click "Delete selected Playlists".
 
 
-THIS IS NOT UNDOABLE
+**THIS IS NOT UNDOABLE**
 ## What does it do
 Pull Scores; Download and Upload BMBF Config; Overwrite files; Read files; Delete Songs; Delete Playlists
 ## Support
 #### [Error Codes](https://github.com/ComputerElite/wiki/wiki/Error-Codes)
+## Contributers
+- darkuni (helped me making the Playlist backuping and restoring possible. Check out his nice program: [Playlist Editor Pro](https://beatsaberquest.com/bmbf/my-tools/playlist-editor-pro/#:~:text=Playlist%20Editor%20Pro%20is%20a,details%20and%20download%20it%20here.))
+- rui2015 (helped testing the tool and gave suggestions)
+- Bunny83 with [SimpleJSON.cs](https://github.com/Bunny83/SimpleJSON/blob/master/SimpleJSON.cs)
