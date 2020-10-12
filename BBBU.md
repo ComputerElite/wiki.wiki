@@ -1,7 +1,7 @@
 # BBBU [Download](https://github.com/ComputerElite/BMBF-BS-Backup-Utility)
 ## How to use
 #### Components
-![](https://github.com/ComputerElite/wiki/blob/main/BBBU/BBBU.png)
+![](https://github.com/ComputerElite/wiki/blob/main/BBBU/BBBU2.png)
 1. Output Box
 2. Box to put in your Quests IP
 3. Box to put in your Backup Name
@@ -12,8 +12,9 @@
 8. Check to restore Mods
 9. Check to restore Replays
 10. Check to restore Sounds
-11. Drop Down menu to select the Backup
-12. Restore Button
+11. Check to restore Mod Configs
+12. Drop Down menu to select the Backup
+13. Restore Button
 #### How to use
 ###### Backup
 Connect your Quest to your PC via a USB Cable and Make Sure BMBF is opened. Then start "BMBF BS Backup Utility.exe" and put in your Quests IP and a Backup Name. Then click "Backup". Wait a few minutes until Everything has finished.
