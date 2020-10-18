@@ -7,5 +7,5 @@
 | PL100 | Playlist Backup Problem | Start your Quest; Start BMBF; Make sure they PC and Quest are connected to the same wifi network; You've put in the right IP; You've choosen a Backup Name |
 | UD100 | Update data can't be accessed | Connect your PC to the Internet |
 | UD200 | Update couldn't be downloaded | Connect your PC to the Internet |
-| QSE100 | No songs processed/zipped | You have songs in the folder you choose |
-| QSE110 | No songs processed/zipped | Your Quest has USB Debugging enabled; You have any Songs in the folder you specified |
+| QSU100 | No songs processed/zipped | You have songs in the folder you choose |
+| QSU110 | No songs processed/zipped | Your Quest has USB Debugging enabled; You have any Songs in the folder you specified |
