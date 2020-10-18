@@ -2,7 +2,7 @@
 A Utility to Backup Songs, Zip them to the right name, make and restore Playlist Backups and Delete Playlists with the Song Files.
 ## How to use
 #### Components
-![](https://github.com/ComputerElite/wiki/blob/6ba5d396a31819bc3829e8dacb74f5ccc5d6f444/QSE/QSE2.png)
+![](https://github.com/ComputerElite/wiki/blob/main/QSU/QSU.png)
 1. Output Box
 2. Choose your Source Folder
 3. Shows your Source Folder
@@ -21,6 +21,7 @@ A Utility to Backup Songs, Zip them to the right name, make and restore Playlist
 16. Button to load Playlists
 17. drop down to choose the Playlist to delete
 18. Delete selected Playlist
+19. Button to enable/disable OneClick install from beatsaver (Registry gets changed)
 #### What to do
 ##### Save Songs
 Start Quest Song Utilities.exe. Connect your Quest to you PC. Check "Auto Mode (Quest only)" (adb or SideQuest required). Then click start and wait a few minutes (about 1 - 6). After it has finished it'll let you know how many Songs it zipped.
