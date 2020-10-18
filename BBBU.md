@@ -16,11 +16,10 @@ Make a full BMBF and Beat Saber Backup and Restore it
 11. Check to restore Mod Configs
 12. Drop Down menu to select the Backup
 13. Restore Button
-#### How to use
-###### Backup
+##### Backup
 Connect your Quest to your PC via a USB Cable and Make Sure BMBF is opened. Then start "BMBF BS Backup Utility.exe" and put in your Quests IP and a Backup Name. Then click "Backup". Wait a few minutes until Everything has finished.
 
-###### Restore
+##### Restore
 Connect your Quest to your PC via a USB Cable and Make Sure BMBF is opened. Then start "BMBF BS Backup Utility.exe" and put in your Quests IP. Then Click the Boxes to choose what to restore and select a Backup in the dropdown Menu. After that click "Restore" and wait a few minutes until it has finished.
 ## What does it do
 Pull and Push Playlist Covers, Scores, Sounds and Replays; Pull Songs and Mods; Upload Songs, Config and Mods to BMBF; Download Config from BMBF
