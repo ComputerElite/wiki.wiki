@@ -1,7 +1,7 @@
 # Beat Saber programs
 Please help me to improve the wiki by going to issues and posting your suggestions.
 ## Individual programs
-- [QSE (Quest Song Exporter)](https://github.com/ComputerElite/wiki/wiki/QSE)
+- [QSU (Quest Song Utilities)](https://github.com/ComputerElite/wiki/wiki/QSU)
 - [QQR (Qosmetics QSaber Replacer)](https://github.com/ComputerElite/wiki/wiki/QQR)
 - [BBBU (BMBF and Beat Saber Backup and Restore Utility)](https://github.com/ComputerElite/wiki/wiki/BBBU)
 - [BU (BMBF Updater)](https://github.com/ComputerElite/wiki/wiki/BU)
