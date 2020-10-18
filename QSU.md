@@ -22,27 +22,34 @@ A Utility to Backup Songs, Zip them to the right name, make and restore Playlist
 17. drop down to choose the Playlist to delete
 18. Delete selected Playlist
 19. Button to enable/disable OneClick install from beatsaver (Registry gets changed)
-#### What to do
-##### Save Songs
+#### Save Songs
 Start Quest Song Utilities.exe. Connect your Quest to you PC. Check "Auto Mode (Quest only)" (adb or SideQuest required). Then click start and wait a few minutes (about 1 - 6). After it has finished it'll let you know how many Songs it zipped.
+<br/>
+<br/>
 
-
-##### Make Song List
+#### Make Song List
 Do everything as above and check "Make List of all songs". This will create a List of all Your Songs with information like Song name, BPM, Song sub name, song author, etc.
+<br/>
+<br/>
 
-
-##### How to do Playlist Backups
+#### How to do Playlist Backups
 Enter your Quests IP and a Backup name and click "Backup Playlists". The It'll save your Playlists.
 
 **Note: It Does Not save Songs. Only Playlist Configuration gets saved.**
+<br/>
+<br/>
 
-
-##### How to restore Playlists
+#### How to restore Playlists
 Enter Your Quests IP and then choose the Backup in the drop down menu. Then press Restore Playlists.
 
 **Note: No Songs get restored. Be sure that you have all Songs that you had when you made the Backup.**
-##### How to delete Playlists with the Songs
+#### How to delete Playlists with the Songs
 Enter your Quests IP nad click "Load Playlists". Then choose the Playlist you want to delete and click "Delete selected Playlists".
+<br/>
+<br/>
+
+#### How to enable OneClick Install
+Connect your Quest to your PC and open "Quest Song Utilities.exe" everytime you install a Update/move the files you'll get a message by User Account control. Click yes to enable one click install with the links qsu://[SongKey] e. g. [qsu://abcd](qsu://abcd). click "Enable BeatSaver oneClick install" and again press yes on everything that appears. After that you will be able to use OneClick install links like [beatsaver://abcd](beatsaver://abcd) to install Songs to your quest. The custom Liks to open the programs don't work because of GitHub.
 
 
 **THIS IS NOT UNDOABLE**
