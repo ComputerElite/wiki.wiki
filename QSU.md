@@ -1,4 +1,4 @@
-# QSE [Download](https://github.com/ComputerElite/QSE)
+# QSU [Download](https://github.com/ComputerElite/QSE)
 A Utility to Backup Songs, Zip them to the right name, make and restore Playlist Backups and Delete Playlists with the Song Files.
 ## How to use
 #### Components
@@ -23,7 +23,7 @@ A Utility to Backup Songs, Zip them to the right name, make and restore Playlist
 18. Delete selected Playlist
 #### What to do
 ##### Save Songs
-Start Quest Song Exporter.exe. Connect your Quest to you PC. Check "Auto Mode (Quest only)" (adb or SideQuest required). Then click start and wait a few minutes (about 1 - 6). After it has finished it'll let you know how many Songs it zipped.
+Start Quest Song Utilities.exe. Connect your Quest to you PC. Check "Auto Mode (Quest only)" (adb or SideQuest required). Then click start and wait a few minutes (about 1 - 6). After it has finished it'll let you know how many Songs it zipped.
 
 
 ##### Make Song List
@@ -46,7 +46,7 @@ Enter your Quests IP nad click "Load Playlists". Then choose the Playlist you wa
 
 **THIS IS NOT UNDOABLE**
 ## What does it do
-Pull Scores; Download and Upload BMBF Config; Overwrite files; Read files; Delete Songs; Delete Playlists
+Pull Scores; Download and Upload BMBF Config; Overwrite files; Read files; Delete Songs; Delete Playlists; Make Registry entrys (controllable by UAC); delete Registry entrys (also UAC; The entries are only by the program)
 ## Support
 #### [Error Codes](https://github.com/ComputerElite/wiki/wiki/Error-Codes)
 ## Contributers
