@@ -1,5 +1,5 @@
 # QSU [Download](https://github.com/ComputerElite/QSE)
-A Utility to Backup Songs, Zip them to the right name, make and restore Playlist Backups and Delete Playlists with the Song Files.
+A Utility to Backup Songs, Zip them to the right name, make and restore Playlist Backups and Delete Playlists with the Song Files. It makes OneClick install via BeatSaver possible.
 ## How to use
 #### Components
 ![](https://github.com/ComputerElite/wiki/blob/main/QSU/QSU2.png)
