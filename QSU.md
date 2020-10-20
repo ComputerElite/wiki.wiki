@@ -21,7 +21,8 @@ A Utility to Backup Songs, Zip them to the right name, make and restore Playlist
 16. Button to load Playlists
 17. drop down to choose the Playlist to delete
 18. Delete selected Playlist
-19. Button to enable/disable OneClick install from beatsaver (Registry gets changed)
+19. Button to enable/disable OneClick install from QSU Links (Registry gets changed)
+20. Button to enable/disable OneClick install from beatsaver (Registry gets changed)
 #### Save Songs
 Start Quest Song Utilities.exe. Connect your Quest to you PC. Check "Auto Mode (Quest only)" (adb or SideQuest required). Then click start and wait a few minutes (about 1 - 6). After it has finished it'll let you know how many Songs it zipped.
 <br/>
@@ -49,7 +50,7 @@ Enter your Quests IP nad click "Load Playlists". Then choose the Playlist you wa
 <br/>
 
 #### How to enable OneClick Install
-Connect your Quest to your PC and open "Quest Song Utilities.exe" everytime you install a Update/move the files you'll get a message by User Account control. Click yes to enable one click install with the links qsu://[SongKey] e. g. [qsu://abcd](qsu://abcd). click "Enable BeatSaver oneClick install" and again press yes on everything that appears. After that you will be able to use OneClick install links like [beatsaver://abcd](beatsaver://abcd) to install Songs to your quest. The custom Liks to open the programs don't work because of GitHub.
+Connect your Quest to your PC and open "Quest Song Utilities.exe" everytime you install a Update/move the files you'll get a message that says to enable custom protocols. Click "Enable QSU OneClick install" and yes on everything that appears to enable one click install with the links qsu://[SongKey] e. g. [qsu://abcd](qsu://abcd). Click "Enable BeatSaver OneClick install" and again press yes on everything that appears. After that you will be able to use OneClick install links like [beatsaver://abcd](beatsaver://abcd) to install Songs to your quest. The custom Liks to open the programs don't work because of GitHub.
 
 
 **THIS IS NOT UNDOABLE**
