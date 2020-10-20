@@ -2,7 +2,7 @@
 A Utility to Backup Songs, Zip them to the right name, make and restore Playlist Backups and Delete Playlists with the Song Files. It makes OneClick install via BeatSaver possible.
 ## How to use
 #### Components
-![](https://github.com/ComputerElite/wiki/blob/main/QSU/QSU2.png)
+![](https://github.com/ComputerElite/wiki/blob/main/QSU/QSU3.png)
 1. Output Box
 2. Choose your Source Folder
 3. Shows your Source Folder
