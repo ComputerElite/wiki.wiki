@@ -3,6 +3,10 @@ A tool to automatically switch between the unmodded and modded version of Beat S
 ## How to use
 ### Components
 
+### Install unmodded Beat Saber (Play multiplayer)
+Open the "Beat Saber Version Switcher.exe" and connect your Quest. Then Press "Install unmodded Beat Saber". Wait until it says finished. Then have fun playing multiplayer.
+### Install modded Beat Saber (Play custom songs)
+Open the "Beat Saber Version Switcher.exe" and connect your Quest. Then Press "Install modded Beat Saber". Wait until it says finished. Then have fun playing custom songs again.
 ## What does it do?
 
 ## Support
