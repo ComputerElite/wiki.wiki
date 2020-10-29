@@ -2,7 +2,7 @@
 A Utility to Backup Songs, Zip them to the right name, make a list of all your songs, make and restore Playlist Backups and Delete Playlists with the Song Files. It makes OneClick install via BeatSaver possible.
 ## How to use
 #### Components
-![](https://github.com/ComputerElite/wiki/blob/main/QSU/QSU3.png)
+![QSU](https://github.com/ComputerElite/wiki/blob/main/QSU/QSU4.png)
 1. Output Box
 2. Choose your Source Folder
 3. Shows your Source Folder
@@ -21,8 +21,9 @@ A Utility to Backup Songs, Zip them to the right name, make a list of all your s
 16. Button to load Playlists
 17. drop down to choose the Playlist to delete
 18. Delete selected Playlist
-19. Button to enable/disable OneClick install from QSU Links (Registry gets changed)
-20. Button to enable/disable OneClick install from beatsaver (Registry gets changed)
+19. Make a BPList from the selected Playlist.
+20. Button to enable/disable OneClick install from QSU Links (Registry gets changed)
+21. Button to enable/disable OneClick install from beatsaver (Registry gets changed)
 #### Save Songs
 Start Quest Song Utilities.exe. Connect your Quest to you PC. Check "Auto Mode (Quest only)" (adb or SideQuest required). Then click start and wait a few minutes (about 1 - 6). After it has finished it'll let you know how many Songs it zipped.
 <br/>
@@ -44,6 +45,10 @@ Enter your Quests IP and a Backup name and click "Backup Playlists". The It'll s
 Enter Your Quests IP and then choose the Backup in the drop down menu. Then press Restore Playlists.
 
 **Note: No Songs get restored. Be sure that you have all Songs that you had when you made the Backup.**
+#### How to make BPLists from your Playlists
+Enter your Quests IP and click "Load Playlists". Then choose the Playlist you want and click "Make BPList". It'll save a .bplist file in the BPLists folder. 
+<br/>
+<br/>
 #### How to delete Playlists with the Songs
 Enter your Quests IP nad click "Load Playlists". Then choose the Playlist you want to delete and click "Delete selected Playlists".
 <br/>
