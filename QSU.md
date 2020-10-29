@@ -60,7 +60,7 @@ Connect your Quest to your PC and open "Quest Song Utilities.exe" everytime you 
 
 **THIS IS NOT UNDOABLE**
 ## What does it do
-Pull Scores; Download and Upload BMBF Config; Overwrite files; Read files; Delete Songs; Delete Playlists; Make Registry entrys (controllable by UAC); delete Registry entrys (also UAC; The entries are only by the program)
+Pull Scores; Download and Upload BMBF Config; Overwrite files; Read files; Delete Songs; Delete Playlists; Make Registry entrys (controllable by UAC); delete Registry entrys (also UAC; The entries are only by the program);;fd
 ## Support
 #### [Error Codes](https://github.com/ComputerElite/wiki/wiki/Error-Codes)
 ## Contributers
