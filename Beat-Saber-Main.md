@@ -6,6 +6,7 @@ Please help me to improve the wiki by going to issues and posting your suggestio
 - [BBBU (BMBF and Beat Saber Backup and Restore Utility)](https://github.com/ComputerElite/wiki/wiki/BBBU)
 - [BU (BMBF Updater)](https://github.com/ComputerElite/wiki/wiki/BU)
 - [BVS (Beat Saber Version Switcher)](https://github.com/ComputerElite/wiki/wiki/BVS)
+- [BM (BMBF Manager)](https://github.com/ComputerElite/wiki/wiki/BM)
 ## Support
 ### Error Codes
 Provide these to whoever is supporting you. 
