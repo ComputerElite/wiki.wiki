@@ -5,6 +5,7 @@ Please help me to improve the wiki by going to issues and posting your suggestio
 - [QQR (Qosmetics QSaber Replacer)](https://github.com/ComputerElite/wiki/wiki/QQR)
 - [BBBU (BMBF and Beat Saber Backup and Restore Utility)](https://github.com/ComputerElite/wiki/wiki/BBBU)
 - [BU (BMBF Updater)](https://github.com/ComputerElite/wiki/wiki/BU)
+- [BVS (Beat Saber Version Switcher)](https://github.com/ComputerElite/wiki/wiki/BVS)
 ## Support
 ### Error Codes
 Provide these to whoever is supporting you. 
