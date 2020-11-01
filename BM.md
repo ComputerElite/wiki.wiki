@@ -1,0 +1,49 @@
+# BM [Download](https://github.com/ComputerElite/BM)
+The Utility to install new Songs, Mods, Switch between the modded and unmodded Version of Beat Saber and Update BMBF.
+## How to use
+### Components
+**Main Window**
+
+![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main.png)
+
+1. Output Box
+2. Quest IP textBox
+3. Opens the Song Window
+4. Opens the Mod Window
+5. Button to update/Install BMBF
+6. Button to switch between modded and unmodded Beat Saber
+
+![Songs](https://github.com/ComputerElite/wiki/blob/main/BM/Songs.png)
+
+1. Output Box
+2. Quest IP textBox
+3. Song Key Input (can be found on BeatSaver)
+4. Button to see which song you choose
+5. Button to install the Song to your Quest
+
+![Mods](https://github.com/ComputerElite/wiki/blob/main/BM/Mods.png)
+
+1. Output Box
+2. Quest IP textBox
+3. List with all mods for your Beat Saber Version
+4. Install Button for the mod you choose from the list.
+
+### How-to
+#### Install new Songs
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Songs". Then go to [BeatSaver.com](https://beatsaver.com) and search for your Song. Put the Song Key shown in the Song Key box in the new window that appeared.
+
+![SongKey](https://github.com/ComputerElite/wiki/blob/main/BM/BeatSaver%20Key.png)
+
+Check if it is the right Song by clicking "See Song Metadata". If it is the right Song click "Install Song". The Song will install to your Quest.
+#### Install new Mods
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Mods". Then choose a mod from the list and click "Install selected mod". The Mod will install to your Quest.
+#### Install/Update BMBF
+Connect your Quest to your PC with a USB Cable and open "BMBF Manager.exe". Make sure you have unmodded Beat Saber (the one you download from the oculus store) and have at least opened it once. Then hit "Update/Install BMBF". After it has finished you are ready to go.
+#### Switch between modded and unmodded Beat Saber
+Connect your Quest to your PC with a USB cable, open "BMBF Manager.exe" and hit "Switch between modded and unmodded Beat Saber". Wait a bit and you will be able to play multiplayer again/play again with mods and custom Songs.
+## What does it do
+pull and push files; uninstall and install Beat Saber; Downlaod BMBF; Install BMBF and uninstall BMBF; Upload Songs and Mods to the BMBF Web Interface; Download Songs and Mods from Discord/BeatSaver
+## Support
+#### [Error Codes](https://github.com/ComputerElite/wiki/wiki/Error-Codes)
+## Contributers
+- Bunny83 with [SimpleJSON.cs](https://github.com/Bunny83/SimpleJSON/blob/master/SimpleJSON.cs)
