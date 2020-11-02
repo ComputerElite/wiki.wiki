@@ -13,13 +13,16 @@ The Utility to install new Songs, Mods, Switch between the modded and unmodded V
 5. Button to update/Install BMBF
 6. Button to switch between modded and unmodded Beat Saber
 
-![Songs](https://github.com/ComputerElite/wiki/blob/main/BM/Songs.png)
+![Songs](https://github.com/ComputerElite/wiki/blob/main/BM/Songs2.png)
 
 1. Output Box
 2. Quest IP textBox
-3. Song Key Input (can be found on BeatSaver)
-4. Button to see which song you choose
-5. Button to install the Song to your Quest
+3. Search Term
+4. Search Button
+5. Results Box
+6. Song Key Input (can be found on BeatSaver/Will be put in when selecting a Song)
+7. Button to see which song you choose
+8. Button to install the Song to your Quest
 
 ![Mods](https://github.com/ComputerElite/wiki/blob/main/BM/Mods.png)
 
@@ -30,6 +33,9 @@ The Utility to install new Songs, Mods, Switch between the modded and unmodded V
 
 ### How-to
 #### Install new Songs
+##### 1. Option
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Songs". Put a Search term in the box named "Search Term" and hit "Search". Select the Song you want from the list below and hit "Install Song". Then wait until it has synced to your Quest.
+##### 2. Option
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Songs". Then go to [BeatSaver.com](https://beatsaver.com) and search for your Song. Put the Song Key shown in the Song Key box in the new window that appeared.
 
 ![SongKey](https://github.com/ComputerElite/wiki/blob/main/BM/BeatSaver%20Key.png)
