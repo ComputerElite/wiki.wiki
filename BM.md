@@ -69,8 +69,24 @@ Connect your Quest to your PC with a USB Cable and open "BMBF Manager.exe". Make
 Connect your Quest to your PC with a USB cable, open "BMBF Manager.exe" and hit "Switch between modded and unmodded Beat Saber". Wait a bit and you will be able to play multiplayer again/play again with mods and custom Songs.
 #### Download BPLists
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Download BPLists". Then put in how many songs you want and click "Install ranked Songs from ScoreSaber" to get ranked songs from Scoresaber. The Songs will install to your Quest and you have to Click Sync to Beat Saber once it appears.
+</br>
+#### Custom Protocol
+current ones:
+
+- Reliable:
+
+bm://mods/install/[ModName] (e. g. bm://mods/install/QuestSounds)
+
+bm://songs/install/[Song Key] (e. g. bm://songs/install/abcd)
+
+- A bit unsable and random:
+
+bm://support/quickfix
+
+bm://support/resetassets
+
 ## What does it do
-pull and push files; uninstall and install Beat Saber; Downlaod BMBF; Install BMBF and uninstall BMBF; Upload Songs and Mods to the BMBF Web Interface; Download Songs and Mods from Discord/BeatSaver; open the Web Browser; make BPLists
+pull and push files; uninstall and install Beat Saber; Downlaod BMBF; Install BMBF and uninstall BMBF; Upload Songs and Mods to the BMBF Web Interface; Download Songs and Mods from Discord/BeatSaver; open the Web Browser; make BPLists; Change Registry (controlable by UAC); Make Custom Protocols
 ## Support
 #### [Error Codes](https://github.com/ComputerElite/wiki/wiki/Error-Codes)
 ## Contributers
