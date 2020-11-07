@@ -4,7 +4,7 @@ The Utility to install new Songs, Mods, Switch between the modded and unmodded V
 ### Components
 **Main Window**
 
-![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main.png)
+![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main2.png)
 
 1. Output Box
 2. Quest IP textBox
@@ -12,6 +12,8 @@ The Utility to install new Songs, Mods, Switch between the modded and unmodded V
 4. Opens the Mod Window
 5. Button to update/Install BMBF
 6. Button to switch between modded and unmodded Beat Saber
+7. Opens the BPList Download Window
+8. Opens BMBF in your Browser
 
 ![Songs](https://github.com/ComputerElite/wiki/blob/main/BM/Songs2.png)
 
@@ -24,12 +26,20 @@ The Utility to install new Songs, Mods, Switch between the modded and unmodded V
 7. Button to see which song you choose
 8. Button to install the Song to your Quest
 
-![Mods](https://github.com/ComputerElite/wiki/blob/main/BM/Mods.png)
+![Mods](https://github.com/ComputerElite/wiki/blob/main/BM/Mods2.png)
 
 1. Output Box
 2. Quest IP textBox
 3. List with all mods for your Beat Saber Version
 4. Install Button for the mod you choose from the list.
+5. Shows more Info of the Mod you choose
+
+![BPLists](https://github.com/ComputerElite/wiki/blob/main/BM/BPLists.png)
+
+1. Output Box
+2. Quest IP TextBox
+3. How many songs to download.
+4. Button to install ranked Songs to your Quest.
 
 ### How-to
 ## **Before you do anything you should enable developer mode if you didn't**
@@ -44,13 +54,15 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 
 Check if it is the right Song by clicking "See Song Metadata". If it is the right Song click "Install Song". The Song will install to your Quest.
 #### Install new Mods
-Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Mods". Then choose a mod from the list and click "Install selected mod". The Mod will install to your Quest.
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Mods". Then choose a mod from the list and click "More Info", if you want more Info about the mod you choose. click "Install selected mod" once you selected a Mod. The Mod will install to your Quest.
 #### Install/Update BMBF
 Connect your Quest to your PC with a USB Cable and open "BMBF Manager.exe". Make sure you have unmodded Beat Saber (the one you download from the oculus store) and have at least opened it once. Then hit "Update/Install BMBF". Read the pop ups carefully and follow them.. After it has finished you are ready to go.
 #### Switch between modded and unmodded Beat Saber
 Connect your Quest to your PC with a USB cable, open "BMBF Manager.exe" and hit "Switch between modded and unmodded Beat Saber". Wait a bit and you will be able to play multiplayer again/play again with mods and custom Songs.
+#### Download BPLists
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Download BPLists". Then put in how many songs you want and click "Download ranked Songs" to get ranked songs from Scoresaber. The Songs will install to your Quest and you have to Click Sync to Beat Saber once it appears.
 ## What does it do
-pull and push files; uninstall and install Beat Saber; Downlaod BMBF; Install BMBF and uninstall BMBF; Upload Songs and Mods to the BMBF Web Interface; Download Songs and Mods from Discord/BeatSaver
+pull and push files; uninstall and install Beat Saber; Downlaod BMBF; Install BMBF and uninstall BMBF; Upload Songs and Mods to the BMBF Web Interface; Download Songs and Mods from Discord/BeatSaver; open the Web Browser; make BPLists
 ## Support
 #### [Error Codes](https://github.com/ComputerElite/wiki/wiki/Error-Codes)
 ## Contributers
