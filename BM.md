@@ -4,7 +4,7 @@ The Utility to install new Songs, Mods, Switch between the modded and unmodded V
 ### Components
 **Main Window**
 
-![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main2.png)
+![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main3.png)
 
 1. Output Box
 2. Quest IP textBox
@@ -14,6 +14,7 @@ The Utility to install new Songs, Mods, Switch between the modded and unmodded V
 6. Button to switch between modded and unmodded Beat Saber
 7. Opens the BPList Download Window
 8. Opens BMBF in your Browser
+9. Opens the Support Section.
 
 ![Songs](https://github.com/ComputerElite/wiki/blob/main/BM/Songs2.png)
 
@@ -41,8 +42,15 @@ The Utility to install new Songs, Mods, Switch between the modded and unmodded V
 3. How many songs to download.
 4. Button to install ranked Songs to your Quest.
 
+![BPLists](https://github.com/ComputerElite/wiki/blob/main/BM/Support.png)
+
+1. Output Box
+2. Quest IP TextBox
+3. Enable/Disable Custom Protocols
+
 ### How-to
 ## **Before you do anything you should enable developer mode if you didn't**
+##The First Time you launch the program it asks you for administrative access. If you want the best support click yes. otherwise no. (can be changed any time in the support section)
 ![EnableDevMode](https://github.com/ComputerElite/wiki/blob/main/BM/EnableDevMode.png)
 #### Install new Songs
 ##### 1. Option
