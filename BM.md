@@ -4,7 +4,7 @@ The Utility to install new Songs, Mods, Switch between the modded and unmodded V
 ### Components
 **Main Window**
 
-![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main4.png)
+![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main5.png)
 
 1. Output Box
 2. Quest IP textBox
@@ -15,7 +15,8 @@ The Utility to install new Songs, Mods, Switch between the modded and unmodded V
 7. Opens the BPList Download Window
 8. Opens BMBF in your Browser
 9. Opens the HitSound Installing window
-10. Opens the Support Section.
+10. Open BMBF and Beat Saber Backup Utility
+11. Opens the Support Section.
 
 ![Songs](https://github.com/ComputerElite/wiki/blob/main/BM/Songs2.png)
 
@@ -49,6 +50,22 @@ The Utility to install new Songs, Mods, Switch between the modded and unmodded V
 9. Check Box to install the Sound as Highscore music
 10. Check Box to install the Sound as Level Cleared
 11. Button to install the Sound
+
+![BBBU](https://github.com/ComputerElite/wiki/blob/main/BM/BBBU.png)
+
+1. Output Box
+2. Box to put in your Quests IP
+3. Box to put in your Backup Name
+4. Backup Button
+5. Check to restore Songs
+6. Check to restore Playlists
+7. Check to restore Scores
+8. Check to restore Mods
+9. Check to restore Replays
+10. Check to restore Sounds
+11. Check to restore Mod Configs
+12. Drop Down menu to select the Backup
+13. Restore Button
 
 ![BPLists](https://github.com/ComputerElite/wiki/blob/main/BM/BPLists.png)
 
@@ -86,21 +103,30 @@ Connect your Quest to your PC with a USB cable, open "BMBF Manager.exe" and hit 
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install HitSounds". Then choose your desired sound via the choose button and then check the box which sound it should bee. Then hit the install button and the Song (and meybe the QuestSounds mod if you don't have it) will install.
 #### Download BPLists
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Download BPLists". Then put in how many songs you want and click "Install ranked Songs from ScoreSaber" to get ranked songs from Scoresaber. The Songs will install to your Quest and you have to Click Sync to Beat Saber once it appears.
+#### Backup BMBF and Beat Saber
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility".Then click "Backup" and wait a few minutes until everything has finished.
+
+#### Restore BMBF and Beat Saber
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility". Then Click the Boxes to choose what to restore and select a Backup in the dropdown Menu. After that click "Restore" and wait a few minutes until it has finished.
 </br>
 #### Custom Protocol
 current ones:
 
 - Reliable:
 
-bm://mods/install/[ModName] (e. g. bm://mods/install/QuestSounds)
+bm://mods/install/[ModName] (e. g. bm://mods/install/QuestSounds; Installs a Mod onto Your Quest)
 
-bm://songs/install/[Song Key] (e. g. bm://songs/install/abcd)
+bm://songs/install/[Song Key] (e. g. bm://songs/install/abcd; Installs a Song onto your Quest)
+
+bm://update (starts a BMBF Update/Install)
+
+bm://switchversion (switched between the modded and unmodded version of BS)
 
 - A bit unsable and random:
 
-bm://support/quickfix
+bm://support/quickfix (executes a quick fix in BMBF)
 
-bm://support/resetassets
+bm://support/resetassets (executes reset assets in BMBF)
 
 ## What does it do
 pull and push files; uninstall and install Beat Saber; Downlaod BMBF; Install BMBF and uninstall BMBF; Upload Songs and Mods to the BMBF Web Interface; Download Songs and Mods from Discord/BeatSaver; open the Web Browser; make BPLists; Change Registry (controlable by UAC); Make Custom Protocols
@@ -108,3 +134,4 @@ pull and push files; uninstall and install Beat Saber; Downlaod BMBF; Install BM
 #### [Error Codes](https://github.com/ComputerElite/wiki/wiki/Error-Codes)
 ## Contributers
 - Bunny83 with [SimpleJSON.cs](https://github.com/Bunny83/SimpleJSON/blob/master/SimpleJSON.cs)
+- darkuni (helped me making the Playlist backuping and restoring possible. Check out his nice program: [Playlist Editor Pro](https://beatsaberquest.com/bmbf/my-tools/playlist-editor-pro/#:~:text=Playlist%20Editor%20Pro%20is%20a,details%20and%20download%20it%20here.))
