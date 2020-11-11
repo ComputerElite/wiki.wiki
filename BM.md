@@ -4,7 +4,7 @@ The Utility to install new Songs, Mods, Switch between the modded and unmodded V
 ### Components
 **Main Window**
 
-![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main5.png)
+![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main6.png)
 
 1. Output Box
 2. Quest IP textBox
@@ -16,7 +16,7 @@ The Utility to install new Songs, Mods, Switch between the modded and unmodded V
 8. Opens BMBF in your Browser
 9. Opens the HitSound Installing window
 10. Open BMBF and Beat Saber Backup Utility
-11. Opens the Support Section.
+11. Opens the Settings.
 
 ![Songs](https://github.com/ComputerElite/wiki/blob/main/BM/Songs2.png)
 
@@ -74,11 +74,13 @@ The Utility to install new Songs, Mods, Switch between the modded and unmodded V
 3. How many songs to download.
 4. Button to install ranked Songs to your Quest.
 
-![Support Section](https://github.com/ComputerElite/wiki/blob/main/BM/Support.png)
+![Support Section](https://github.com/ComputerElite/wiki/blob/main/BM/Support2.png)
 
 1. Output Box
 2. Quest IP TextBox
-3. Enable/Disable Custom Protocols
+3. Choose a Custom Background
+4. Reset the Custom Background
+5. Enable/Disable Custom Protocols
 
 ### How-to
 ## **Before you do anything you should enable developer mode if you didn't**
