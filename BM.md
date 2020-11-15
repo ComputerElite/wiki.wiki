@@ -1,5 +1,5 @@
 # BM [Download](https://github.com/ComputerElite/BM)
-The Utility to install new Songs, Mods, Switch between the modded and unmodded Version of Beat Saber and Update BMBF.
+The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSounds, download automatically made Playlists, get better support and switch between the modded and unmodded Version of Beat Saber
 ## How to use
 ### Components
 **Main Window**
@@ -131,7 +131,7 @@ bm://support/quickfix (executes a quick fix in BMBF)
 bm://support/resetassets (executes reset assets in BMBF)
 
 ## What does it do
-pull and push files; uninstall and install Beat Saber; Downlaod BMBF; Install BMBF and uninstall BMBF; Upload Songs and Mods to the BMBF Web Interface; Download Songs and Mods from Discord/BeatSaver; open the Web Browser; make BPLists; Change Registry (controlable by UAC); Make Custom Protocols
+pull and push files; uninstall and install Beat Saber; Downlaod BMBF; Install BMBF and uninstall BMBF; Upload Songs and Mods to the BMBF Web Interface; Download Songs and Mods from Discord/BeatSaver; open the Web Browser; make BPLists; Change Registry (controlable by UAC); Make Custom Protocols; Change Mod configs
 ## Support
 #### [Error Codes](https://github.com/ComputerElite/wiki/wiki/Error-Codes)
 ## Contributers
