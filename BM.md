@@ -4,7 +4,7 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 ### Components
 **Main Window**
 
-![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main6.png)
+![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main7.png)
 
 1. Output Box
 2. Quest IP textBox
@@ -37,7 +37,7 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 4. Install Button for the mod you choose from the list.
 5. Shows more Info of the Mod you choose
 
-![HitSound](https://github.com/ComputerElite/wiki/blob/main/BM/HitSound.png)
+![HitSound](https://github.com/ComputerElite/wiki/blob/main/BM/HitSound2.png)
 
 1. Output Box
 2. Quest IP TextBox
@@ -50,6 +50,7 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 9. Check Box to install the Sound as Highscore music
 10. Check Box to install the Sound as Level Cleared
 11. Button to install the Sound
+12. Reset selected HitSounds
 
 ![BBBU](https://github.com/ComputerElite/wiki/blob/main/BM/BBBU.png)
 
@@ -67,12 +68,14 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 12. Drop Down menu to select the Backup
 13. Restore Button
 
-![BPLists](https://github.com/ComputerElite/wiki/blob/main/BM/BPLists.png)
+![BPLists](https://github.com/ComputerElite/wiki/blob/main/BM/BPLists2.png)
 
 1. Output Box
 2. Quest IP TextBox
 3. How many songs to download.
-4. Button to install ranked Songs to your Quest.
+4. From which user to download the Bookmarks.
+5. Button to install ranked Songs to your Quest.
+6. Install Bookmarked Songs from the User you specified.
 
 ![Support Section](https://github.com/ComputerElite/wiki/blob/main/BM/Support2.png)
 
