@@ -12,7 +12,7 @@ This goes over the workings in BMBF and **NOT** about how to use BMBF. It might 
 Where does BMBF Save which Data? Some Data is saved in the BMBFData Folder and Some in the BeatSaber folder. Which is where will get covered here.
 ## Beat Saber folder
 The Beat Saber folder is at "/sdcard/Android/data/com.beatgames.beatsaber/files". I'll be saying the folder structure from this folder.
-In the Beat Saber folder do active things get saved. Most mods also save their data that they generate/use in this folder.
+In the it most things data that is retained between launches of the game is stored. Most mods also save their data that they generate/use in this folder.
 - activated mods are at "/mods".
 - mod configs are at "/mod_cfgs".
 - libraries that get used by the mods are at "/libs".
