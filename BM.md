@@ -52,21 +52,23 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 11. Button to install the Sound
 12. Reset selected HitSounds
 
-![BBBU](https://github.com/ComputerElite/wiki/blob/main/BM/BBBU.png)
+![BBBU](https://github.com/ComputerElite/wiki/blob/main/BM/BBBU2.png)
 
 1. Output Box
 2. Box to put in your Quests IP
 3. Box to put in your Backup Name
 4. Backup Button
-5. Check to restore Songs
-6. Check to restore Playlists
-7. Check to restore Scores
-8. Check to restore Mods
-9. Check to restore Replays
-10. Check to restore Sounds
-11. Check to restore Mod Configs
-12. Drop Down menu to select the Backup
-13. Restore Button
+5. Advanced Backup Button
+6. Check to restore Songs
+7. Check to restore Playlists
+8. Check to restore Scores
+9. Check to restore Mods
+10. Check to restore Replays
+11. Check to restore Sounds
+12. Check to restore Mod Configs
+13. Check to restore Old Game Version (only Advanced Backups)
+14. Drop Down menu to select the Backup
+15. Restore Button
 
 ![BPLists](https://github.com/ComputerElite/wiki/blob/main/BM/BPLists2.png)
 
@@ -110,6 +112,8 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Download BPLists". Then put in how many songs you want and click "Install ranked Songs from ScoreSaber" to get ranked songs from Scoresaber. The Songs will install to your Quest and you have to Click Sync to Beat Saber once it appears.
 #### Backup BMBF and Beat Saber
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility".Then click "Backup" and wait a few minutes until everything has finished.
+## Backup game Version
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility".Then click "Advanced Backup" and wait a few minutes until everything has finished.
 
 #### Restore BMBF and Beat Saber
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility". Then Click the Boxes to choose what to restore and select a Backup in the dropdown Menu. After that click "Restore" and wait a few minutes until it has finished.
@@ -126,6 +130,12 @@ bm://songs/install/[Song Key] (e. g. bm://songs/install/abcd; Installs a Song on
 bm://update (starts a BMBF Update/Install)
 
 bm://switchversion (switched between the modded and unmodded version of BS)
+
+bm://bbbu/backup/[Backup Name] (Makes a Backup via BBBU)
+
+bm://bbbu/abackup/[Backup Name] (Makes a Advanced Backup via BBBU)
+
+bm://bbbu/restore/[Backup Name] (Selects the Backup in BBBU if it exists)
 
 - A bit unsable and random:
 
