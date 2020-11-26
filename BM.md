@@ -79,13 +79,14 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 5. Button to install ranked Songs to your Quest.
 6. Install Bookmarked Songs from the User you specified.
 
-![Support Section](https://github.com/ComputerElite/wiki/blob/main/BM/Support2.png)
+![Settings](https://github.com/ComputerElite/wiki/blob/main/BM/Support3.png)
 
 1. Output Box
 2. Quest IP TextBox
 3. Choose a Custom Background
 4. Reset the Custom Background
 5. Enable/Disable Custom Protocols
+6. Button to import Backups from BBBU if you just switched
 
 ### How-to
 ## **Before you do anything you should enable developer mode if you didn't**
