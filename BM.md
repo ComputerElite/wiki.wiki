@@ -138,7 +138,7 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 
 ### How-to
 ## **Before you do anything you should enable developer mode if you didn't**
-##The First Time you launch the program it asks you for administrative access. If you want the best support click yes. otherwise no. (can be changed any time in the support section)
+## The First Time you launch the program it asks you for administrative access. If you want the best support click yes. otherwise no. (can be changed any time in the support section)
 ![EnableDevMode](https://github.com/ComputerElite/wiki/blob/main/BM/EnableDevMode.png)
 #### Install new Songs
 ##### 1. Option
