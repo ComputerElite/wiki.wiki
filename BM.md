@@ -123,7 +123,7 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 5. Button to install ranked Songs to your Quest.
 6. Install Bookmarked Songs from the User you specified.
 
-![Settings](https://github.com/ComputerElite/wiki/blob/main/BM/Support5.png)
+![Settings](https://github.com/ComputerElite/wiki/blob/main/BM/Support6.png)
 
 1. Output Box
 2. Quest IP TextBox
@@ -134,6 +134,7 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 7. Button to import Backups from BBBU if you just switched
 8. Button to import Backups from QSU if you just switched
 9. Button to enable adb windows. (not reccommended unless you are debugging)
+10. Toggle Keep Alive (wakes the quest from sleep every 15 seconds)
 
 ### How-to
 ## **Before you do anything you should enable developer mode if you didn't**
