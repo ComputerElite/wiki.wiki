@@ -4,7 +4,7 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 ### Components
 **Main Window**
 
-![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main7.png)
+![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main8.png)
 
 1. Output Box
 2. Quest IP textBox
@@ -16,7 +16,8 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 8. Opens BMBF in your Browser
 9. Opens the HitSound Installing window
 10. Open BMBF and Beat Saber Backup Utility
-11. Opens the Settings.
+11. Opens Quest Song Utilities
+12. Opens the Settings.
 
 ![Songs](https://github.com/ComputerElite/wiki/blob/main/BM/Songs2.png)
 
@@ -36,6 +37,27 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 3. List with all mods for your Beat Saber Version
 4. Install Button for the mod you choose from the list.
 5. Shows more Info of the Mod you choose
+
+![Mods](https://github.com/ComputerElite/wiki/blob/main/BM/Mods2.png)
+1. Output Box
+2. Choose your Source Folder
+3. Shows your Source Folder
+4. Choose your Destination Folder
+5. Shows your Destination Folder
+6. check to make List of Songs
+7. check to only check zip files
+8. check to overwrite existing zips
+9. check to enable auto mode
+10. Start Button
+11. Box to put in your Quests IP
+12. Box to put in the name for your Playlist Backup
+13. Button to Backup Playlists
+14. drop down menu to choose your Playlist Backup
+15. Button to Restore Playlists
+16. Button to load Playlists
+17. drop down to choose the Playlist to delete
+18. Delete selected Playlist
+19. Make a BPList from the selected Playlist.
 
 ![HitSound](https://github.com/ComputerElite/wiki/blob/main/BM/HitSound2.png)
 
@@ -79,15 +101,17 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 5. Button to install ranked Songs to your Quest.
 6. Install Bookmarked Songs from the User you specified.
 
-![Settings](https://github.com/ComputerElite/wiki/blob/main/BM/Support4.png)
+![Settings](https://github.com/ComputerElite/wiki/blob/main/BM/Support5.png)
 
 1. Output Box
 2. Quest IP TextBox
 3. Choose a Custom Background
 4. Reset the Custom Background
 5. Enable/Disable Custom Protocols
-6. Button to import Backups from BBBU if you just switched
-7. Button to enable adb windows. (not reccommended unless you are debugging)
+6. Button to enable Beat Saver One Click Install
+7. Button to import Backups from BBBU if you just switched
+8. Button to import Backups from QSU if you just switched
+9. Button to enable adb windows. (not reccommended unless you are debugging)
 
 ### How-to
 ## **Before you do anything you should enable developer mode if you didn't**
