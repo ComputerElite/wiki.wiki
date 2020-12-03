@@ -30,34 +30,14 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 7. Button to see which song you choose
 8. Button to install the Song to your Quest
 
-![Mods](https://github.com/ComputerElite/wiki/blob/main/BM/Mods2.png)
+![Mods](https://github.com/ComputerElite/wiki/blob/main/BM/Mods3.png)
 
 1. Output Box
 2. Quest IP textBox
 3. List with all mods for your Beat Saber Version
-4. Install Button for the mod you choose from the list.
-5. Shows more Info of the Mod you choose
-
-![Mods](https://github.com/ComputerElite/wiki/blob/main/BM/Mods2.png)
-1. Output Box
-2. Choose your Source Folder
-3. Shows your Source Folder
-4. Choose your Destination Folder
-5. Shows your Destination Folder
-6. check to make List of Songs
-7. check to only check zip files
-8. check to overwrite existing zips
-9. check to enable auto mode
-10. Start Button
-11. Box to put in your Quests IP
-12. Box to put in the name for your Playlist Backup
-13. Button to Backup Playlists
-14. drop down menu to choose your Playlist Backup
-15. Button to Restore Playlists
-16. Button to load Playlists
-17. drop down to choose the Playlist to delete
-18. Delete selected Playlist
-19. Make a BPList from the selected Playlist.
+4. Shows more Info of the Mod you choose
+5. Install Button for the mod you choose from the list.
+6. Update all Mods
 
 ![HitSound](https://github.com/ComputerElite/wiki/blob/main/BM/HitSound2.png)
 
