@@ -30,7 +30,7 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 7. Button to see which song you choose
 8. Button to install the Song to your Quest
 
-![Mods](https://github.com/ComputerElite/wiki/blob/main/BM/Mods3.png)
+![Mods](https://github.com/ComputerElite/wiki/blob/main/BM/Mods4.png)
 
 1. Output Box
 2. Quest IP textBox
@@ -38,6 +38,14 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 4. Shows more Info of the Mod you choose
 5. Install Button for the mod you choose from the list.
 6. Update all Mods
+
+Colors: 
+
+        Red = Update exists.
+
+     Yellow = Not Installed
+
+      Green = Newest Version installed
 
 ![HitSound](https://github.com/ComputerElite/wiki/blob/main/BM/HitSound2.png)
 
