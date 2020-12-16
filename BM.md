@@ -19,7 +19,7 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 11. Opens Quest Song Utilities
 12. Opens the Settings.
 
-![Songs](https://github.com/ComputerElite/wiki/blob/main/BM/Songs2.png)
+![Songs](https://github.com/ComputerElite/wiki/blob/main/BM/Songs3.png)
 
 1. Output Box
 2. Quest IP textBox
@@ -29,8 +29,11 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 6. Song Key Input (can be found on BeatSaver/Will be put in when selecting a Song)
 7. Button to see which song you choose
 8. Button to install the Song to your Quest
+9. Upload a zip to BMBF
+10. Shows current operation
+11. Progress of current operation
 
-![Mods](https://github.com/ComputerElite/wiki/blob/main/BM/Mods4.png)
+![Mods](https://github.com/ComputerElite/wiki/blob/main/BM/Mods5.png)
 
 1. Output Box
 2. Quest IP textBox
@@ -38,6 +41,8 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 4. Shows more Info of the Mod you choose
 5. Install Button for the mod you choose from the list.
 6. Update all Mods
+7. Shows current operation
+8. progress of curent operation
 
 Colors: 
 
