@@ -11,5 +11,5 @@
 | UD200 | Update couldn't be downloaded | Connect your PC to the Internet |
 | QSU100 | No songs processed/zipped | You have songs in the folder you choose |
 | QSU110 | No songs processed/zipped | Your Quest has USB Debugging enabled; You have any Songs in the folder you specified |
-| BM100 | Couldn't reach QuestBoard Website | Check if you have internet or try opening [The Quest Board Website](http://www.questboard.xyz) if it's down |
+| BM100 | Couldn't reach QuestBoard Website | Check if you have internet or try opening [The Quest Board Website](http://www.questmodding.com) if it's down |
 | BM200 | Couldn't download a mod | Check if you can reach Discord and GitHub |
