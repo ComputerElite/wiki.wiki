@@ -4,7 +4,7 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 ### Components
 **Main Window**
 
-![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main8.png)
+![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main9.png)
 
 1. Output Box
 2. Quest IP textBox
@@ -17,7 +17,8 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 9. Opens the HitSound Installing window
 10. Open BMBF and Beat Saber Backup Utility
 11. Opens Quest Song Utilities
-12. Opens the Settings.
+12. Opens the Qosmetics Window
+13. Opens the Settings.
 
 ![Songs](https://github.com/ComputerElite/wiki/blob/main/BM/Songs3.png)
 
@@ -66,6 +67,25 @@ Colors:
 10. Check Box to install the Sound as Level Cleared
 11. Button to install the Sound
 12. Reset selected HitSounds
+
+![Qosmetics](https://github.com/ComputerElite/wiki/blob/main/BM/Qosmetics.png)
+
+1. Output Box
+2. Bot to put your Quests IP
+3. List with QSabers
+4. List with QWalls
+5. List with QBloqs
+6. Picture of the selected QSaber
+7. Picture of the selected QWall
+8. Picture of the selected QBloq
+9. Opens the Picture of the selected QSaber in your Browser
+10. Opens the Picture of the selected QWall in your Browser
+11. Opens the Picture of the selected QBloq in your Browser
+12. Adds the selected QSaber to the download queue
+13. Adds the selected QWall to the download queue
+14. Adds the selected QBloq to the download queue
+15. Shows the current operation
+16. Progress of current operation
 
 ![QSU](https://github.com/ComputerElite/wiki/blob/main/BM/QSU.png)
 
@@ -144,16 +164,27 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 Check if it is the right Song by clicking "See Song Metadata". If it is the right Song click "Install Song". The Song will install to your Quest.
 #### Install new Mods
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Mods". Then choose a mod from the list and click "More Info", if you want more Info about the mod you choose. click "Install selected mod" once you selected a Mod. The Mod will install to your Quest.
+
+#### Install new Qosmetics
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Qosmetics". Then select the Qosmetic you want and click the corresponding "add to queue" button.
+
+**Note:** You need the Qosmetics mod which the program should install by itself for Qosmetics to work.
+
 #### Install/Update BMBF
 Connect your Quest to your PC with a USB Cable and open "BMBF Manager.exe". Make sure you have unmodded Beat Saber (the one you download from the oculus store) and have at least opened it once. Then hit "Update/Install BMBF". Read the pop ups carefully and follow them.. After it has finished you are ready to go.
+
 #### Switch between modded and unmodded Beat Saber
 Connect your Quest to your PC with a USB cable, open "BMBF Manager.exe" and hit "Switch between modded and unmodded Beat Saber". Wait a bit and you will be able to play multiplayer again/play again with mods and custom Songs.
+
 #### Install HitSounds
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install HitSounds". Then choose your desired sound via the choose button and then check the box which sound it should bee. Then hit the install button and the Song (and meybe the QuestSounds mod if you don't have it) will install.
+
 #### Download BPLists
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Download BPLists". Then put in how many songs you want and click "Install ranked Songs from ScoreSaber" to get ranked songs from Scoresaber. The Songs will install to your Quest and you have to Click Sync to Beat Saber once it appears.
+
 #### Backup BMBF and Beat Saber
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility".Then click "Backup" and wait a few minutes until everything has finished.
+
 #### Backup game Version
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility".Then click "Advanced Backup" and wait a few minutes until everything has finished.
 
