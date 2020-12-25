@@ -68,7 +68,7 @@ Colors:
 11. Button to install the Sound
 12. Reset selected HitSounds
 
-![Qosmetics](https://github.com/ComputerElite/wiki/blob/main/BM/Qosmetics.png)
+![Qosmetics](https://github.com/ComputerElite/wiki/blob/main/BM/Qosmetics2.png)
 
 1. Output Box
 2. Bot to put your Quests IP
@@ -84,8 +84,11 @@ Colors:
 12. Adds the selected QSaber to the download queue
 13. Adds the selected QWall to the download queue
 14. Adds the selected QBloq to the download queue
-15. Shows the current operation
-16. Progress of current operation
+15. Shows the original message of the selected QSaber
+16. Shows the original message of the selected QWall
+17. Shows the original message of the selected QBloq
+18. Shows the current operation
+19. Progress of current operation
 
 ![QSU](https://github.com/ComputerElite/wiki/blob/main/BM/QSU.png)
 
