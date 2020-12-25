@@ -43,7 +43,7 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 5. Install Button for the mod you choose from the list.
 6. Update all Mods
 7. Shows current operation
-8. progress of curent operation
+8. progress of current operation
 
 Colors: 
 
