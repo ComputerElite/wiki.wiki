@@ -1,5 +1,7 @@
 # Error codes:
 
+**Note:** only 1 ADB device can be connected at once
+
 | Error Code | Caused by | possible fix |
 | --- | --- | --- |
 | ADB100 | ADB is not installed | Download  [adb](https://developer.android.com/studio/releases/platform-tools) or [SideQuest](https://sidequestvr.com/setup-howto) |
