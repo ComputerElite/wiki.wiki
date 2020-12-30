@@ -1,5 +1,5 @@
 # QQR [Download](https://github.com/ComputerElite/QQR)
-Fix the most common QSaber program
+Fix the most common QSaber problem. This program just deletes 2 files on your Quest. Don't doenload the program but delete them yourself in the places shown below under what does it do
 ## How to use
 #### Components
 ![](https://github.com/ComputerElite/wiki/blob/main/QQR/QQR.png)
