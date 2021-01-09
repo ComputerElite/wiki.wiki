@@ -1,3 +1,13 @@
+# Overview
+- [How to enable developer mode on the Oculus Quest](#how-to-enable-developer-mode-on-the-oculus-quest)
+  - [Enable Developer mode in the oculus app](#enable-developer-mode-in-the-oculus-app)
+- [I have no credit card](#i-have-no-credit-card)
+  - [Create a new developer account](#create-a-new-developer-account)
+  - [Create new organization](#create-new-organization)
+  - [Add yourself to the organization](#add-yourself-to-the-organization)
+  - [Enable Developer mode in the oculus app](#enable-developer-mode-in-the-oculus-app)
+
+
 # How to enable developer mode on the Oculus Quest
 First head to [the oculus dashboard](https://dashboard.oculus.com/) and sign in with your Facebook Account. You'll need to provide a credit card to verify. If you don't have a credit card you can do the steps [here](#i-have-no-credit-card). After you successfully logged in and verified you can create your new Organization.
 
@@ -6,6 +16,8 @@ First head to [the oculus dashboard](https://dashboard.oculus.com/) and sign in 
 ![DevModeCreateOrg](https://github.com/ComputerElite/wiki/blob/main/BM/DevModeCreateOrg.png)
 
 After you created it, you can enable Developer mode in the oculus app on your smartphone.
+
+## Enable Developer mode in the oculus app
 
 ![EnableDevMode](https://github.com/ComputerElite/wiki/blob/main/BM/EnableDevMode.png)
 
@@ -21,7 +33,7 @@ Go to the [sign up page for oculus developers](https://developer.oculus.com/sign
 
 ![2fa](https://github.com/ComputerElite/wiki/blob/main/BM/2fa.png)
 
-## Create new Organization
+## Create new organization
 After you did that head to the [oculus dashboard](https://dashboard.oculus.com/) and create a organization with (almost) any name you want.
 
 ![DevModeDashboard](https://github.com/ComputerElite/wiki/blob/main/BM/DevModeDashboard.png)
@@ -33,6 +45,7 @@ After you created your Organization you have to add your Facebook profile to you
 
 ![DevModeCreateOrg](https://github.com/ComputerElite/wiki/blob/main/BM/addmember.png)
 
+## Enable Developer mode in the oculus app
 Then you should be able to enable the developer mode in your Oculus app on your smartphone.
 
 ![EnableDevMode](https://github.com/ComputerElite/wiki/blob/main/BM/EnableDevMode.png)
