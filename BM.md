@@ -153,9 +153,9 @@ Colors:
 10. Toggle Keep Alive (wakes the quest from sleep every 15 seconds)
 
 ### How-to
-## **Before you do anything you should enable developer mode if you didn't**
-## The First Time you launch the program it asks you for administrative access. If you want the best support click yes. otherwise no. (can be changed any time in the support section)
-![EnableDevMode](https://github.com/ComputerElite/wiki/blob/main/BM/EnableDevMode.png)
+## **For BMBF Manager to work properly you have to enable developer mode on your Quest. You can find a written guide [here](https://github.com/ComputerElite/wiki/wiki/Enable-Developer-Mode-for-OQ)**
+## The First Time you launch the program it asks you for administrative access. If you want the best support click yes. otherwise no. (can be changed any time in the settings)
+
 #### Install new Songs
 ##### 1. Option
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Songs". Put a Search term in the box named "Search Term" and hit "Search". Select the Song you want from the list below. Then check if it is the right Song by clicking "See Song Metadata". If it is the right Song click "Install Song". The Song will install to your Quest.
