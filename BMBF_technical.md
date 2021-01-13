@@ -17,7 +17,7 @@ In the it most things data that is retained between launches of the game is stor
 - mod configs are at "/mod_cfgs".
 - libraries that get used by the mods are at "/libs".
 - old sabers (before Qosmetics) get copied to "/sabers".
-- replays from the replay mod (one txt file per difficulty/song) are at "/replays".
+- replays from the replay mod (one questReplayFileForQuestDontTryOnPcAlsoPinkEraAndLillieAreCuteBtwWilliamGay file per difficulty/song; and no I'm not joking, this is the real file extension) are at "/replays".
 - sounds from the Quest Sounds mod are at "/sounds".
 - Play time, scores, Player Name, etc. are in the file "/PlayerData.dat". This file must get copied if you want to keep your Scores when you Update.
 - your Avatar is in the file "/AvatarData.dat".
