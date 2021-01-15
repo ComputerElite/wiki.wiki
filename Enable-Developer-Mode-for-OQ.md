@@ -49,3 +49,6 @@ After you created your Organization you have to add your Facebook profile to you
 Then you should be able to enable the developer mode in your Oculus app on your smartphone.
 
 ![EnableDevMode](https://github.com/ComputerElite/wiki/blob/main/BM/EnableDevMode.png)
+
+## Writers
+- ComputerElite
