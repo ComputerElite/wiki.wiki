@@ -11,3 +11,6 @@ Connect your Quest and hit the run button.
 It deletes /sdcard/Qosmetics/sabers/testSaber.qsaber and /sdcard/Android/data/com.beatgames.beatsaber/files/sabers/testSaber.qsaber
 ## Support
 #### [Error Codes](https://github.com/ComputerElite/wiki/wiki/Error-Codes)
+
+## Writers
+- ComputerElite
