@@ -16,3 +16,6 @@ Pull Files; Install apks; Push files; Delete Folders
 #### [Error Codes](https://github.com/ComputerElite/wiki/wiki/Error-Codes)
 ## Contributers
 - Bunny83 with [SimpleJSON.cs](https://github.com/Bunny83/SimpleJSON/blob/master/SimpleJSON.cs)
+
+## Writers
+- ComputerElite
