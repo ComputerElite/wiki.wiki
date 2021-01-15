@@ -5,7 +5,7 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 - [Main Menu](#main-menu)
    - [Install/Update BMBF](#installupdate-bmbf)
    - [Switch between modded and unmodded Beat Saber](#switch-between-modded-and-unmodded-beat-saber)
-- [Songs Installing](#songs-installing)
+- [Song Installing](#song-installing)
    - [Install new Songs](#install-new-songs)
       - [1. Option](#1-option)
       - [2. Option](#2-option)
@@ -25,11 +25,11 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
    - [Edit Playlists](#edit-playlists)
    - [Delete Songs](#delete-songs)
    - [Create new Playlist](#create-new-playlist)
-   - [Rename exiting Playlist](#rename-existing-playlist)
+   - [Rename existing Playlist](#rename-existing-playlist)
    - [Export Playlist as BPList](#export-playlist-as-bplist)
    - [Import a BPList](#import-a-bplist)
    - [Change Playlist Cover](#change-playlist-cover)
-   - [Delete Playlist](#delete-playlists)
+   - [Delete Playlist](#delete-playlist)
    - [Show anything of the song](#show-anything-of-the-song)
 - [Quest Song Utilities](#quest-song-utilities)
    - [Save Songs](#save-songs)
@@ -269,7 +269,7 @@ Select the song you want to delete and click the "delete song" button in the mid
 #### Create new Playlist
 Type a Playlist name in the corresponding text box and then hit "Create new Playlist".
 
-#### Rename exiting Playlist
+#### Rename existing Playlist
 Type a Playlist name in the corresponding text box, select the playlist you want to rename and hit "Rename Playlist".
 
 #### Export Playlist as BPList
