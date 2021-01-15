@@ -11,3 +11,6 @@ Please help me to improve the wiki by going to issues and posting your suggestio
 ### Error Codes
 Provide these to whoever is supporting you. 
 [See all error Codes](https://github.com/ComputerElite/wiki/wiki/Error-Codes)
+
+## Writers
+- ComputerElite
