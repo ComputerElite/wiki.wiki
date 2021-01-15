@@ -91,3 +91,6 @@ client.UploadValues("http://" + QuestIP + ":50000/host/beatsaber/commitconfig", 
 WebClient client = new WebClient()
 client.UploadData("http://" + QuestIP + ":50000/host/mod/install/step1", "POST", new byte[0]);
 ```
+
+## Writers
+- ComputerElite
