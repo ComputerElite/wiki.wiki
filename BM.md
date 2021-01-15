@@ -1,10 +1,14 @@
 # BM [Download](https://github.com/ComputerElite/BM)
 The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSounds, download automatically made Playlists, get better support and switch between the modded and unmodded Version of Beat Saber
 ## How to use
-### Components
-**Main Window**
 
-![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main9.png)
+### How-to
+## **For BMBF Manager to work properly you have to enable developer mode on your Quest. You can find a written guide [here](https://github.com/ComputerElite/wiki/wiki/Enable-Developer-Mode-for-OQ)**
+## The First Time you launch the program it asks you for administrative access. If you want the best support click yes. otherwise no. (can be changed any time in the settings)
+
+### Main Menu
+
+![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main10.png)
 
 1. Output Box
 2. Quest IP textBox
@@ -18,7 +22,16 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 10. Open BMBF and Beat Saber Backup Utility
 11. Opens Quest Song Utilities
 12. Opens the Qosmetics Window
-13. Opens the Settings.
+13. Opens the Playlist Editor
+14. Opens the Settings.
+
+#### Install/Update BMBF
+Connect your Quest to your PC with a USB Cable and open "BMBF Manager.exe". Make sure you have unmodded Beat Saber (the one you download from the oculus store) and have at least opened it once. Then hit "Update/Install BMBF". Read the pop ups carefully and follow them.. After it has finished you are ready to go.
+
+#### Switch between modded and unmodded Beat Saber
+Connect your Quest to your PC with a USB cable, open "BMBF Manager.exe" and hit "Switch between modded and unmodded Beat Saber". Wait a bit and you will be able to play multiplayer again/play again with mods and custom Songs.
+
+### Song Installing
 
 ![Songs](https://github.com/ComputerElite/wiki/blob/main/BM/Songs3.png)
 
@@ -33,6 +46,18 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 9. Upload a zip to BMBF
 10. Shows current operation
 11. Progress of current operation
+
+#### Install new Songs
+##### 1. Option
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Songs". Put a Search term in the box named "Search Term" and hit "Search". Select the Song you want from the list below. Then check if it is the right Song by clicking "See Song Metadata". If it is the right Song click "Install Song". The Song will install to your Quest.
+##### 2. Option
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Songs". Then go to [BeatSaver.com](https://beatsaver.com) and search for your Song. Put the Song Key shown in the Song Key box in the new window that appeared.
+
+![SongKey](https://github.com/ComputerElite/wiki/blob/main/BM/BeatSaver%20Key.png)
+
+Check if it is the right Song by clicking "See Song Metadata". If it is the right Song click "Install Song". The Song will install to your Quest.
+
+### Mod Installing
 
 ![Mods](https://github.com/ComputerElite/wiki/blob/main/BM/Mods5.png)
 
@@ -53,20 +78,10 @@ Colors:
 
       Green = Newest Version installed
 
-![HitSound](https://github.com/ComputerElite/wiki/blob/main/BM/HitSound2.png)
+#### Install new Mods
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Mods". Then choose a mod from the list and click "More Info", if you want more Info about the mod you choose. click "Install selected mod" once you selected a Mod. The Mod will install to your Quest.
 
-1. Output Box
-2. Quest IP TextBox
-3. Button to choose the Sound you want.
-4. Box that shows the path to the sound
-5. Check Box to install the Sound as HitSound
-6. Check Box to install the Sound as Bad HitSound
-7. Check Box to install the Sound as Menu Music
-8. Check Box to install the Sound as Manu Click
-9. Check Box to install the Sound as Highscore music
-10. Check Box to install the Sound as Level Cleared
-11. Button to install the Sound
-12. Reset selected HitSounds
+### Qosmetics Installing
 
 ![Qosmetics](https://github.com/ComputerElite/wiki/blob/main/BM/Qosmetics2.png)
 
@@ -90,6 +105,150 @@ Colors:
 18. Shows the current operation
 19. Progress of current operation
 
+#### Install new Qosmetics
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Qosmetics". Then select the Qosmetic you want and click the corresponding "add to queue" button.
+
+**Note:** You need the Qosmetics mod which the program should install by itself for Qosmetics to work.
+
+### Histsound Installing
+
+![HitSound](https://github.com/ComputerElite/wiki/blob/main/BM/HitSound2.png)
+
+1. Output Box
+2. Quest IP TextBox
+3. Button to choose the Sound you want.
+4. Box that shows the path to the sound
+5. Check Box to install the Sound as HitSound
+6. Check Box to install the Sound as Bad HitSound
+7. Check Box to install the Sound as Menu Music
+8. Check Box to install the Sound as Manu Click
+9. Check Box to install the Sound as Highscore music
+10. Check Box to install the Sound as Level Cleared
+11. Button to install the Sound
+12. Reset selected HitSounds
+
+#### Install HitSounds
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install HitSounds". Then choose your desired sound via the choose button and then check the box which sound it should bee. Then hit the install button and the Song (and meybe the QuestSounds mod if you don't have it) will install.
+
+### BPList downloading
+
+![BPLists](https://github.com/ComputerElite/wiki/blob/main/BM/BPLists2.png)
+
+1. Output Box
+2. Quest IP TextBox
+3. How many songs to download.
+4. From which user to download the Bookmarks.
+5. Button to install ranked Songs to your Quest.
+6. Install Bookmarked Songs from the User you specified.
+
+#### Download BPLists
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Download BPLists". Then put in how many songs you want and click "Install ranked Songs from ScoreSaber" to get ranked songs from Scoresaber. The Songs will install to your Quest and you have to Click Sync to Beat Saber once it appears.
+
+### BMBF and Beat Saber Backup Utility
+
+![BBBU](https://github.com/ComputerElite/wiki/blob/main/BM/BBBU2.png)
+
+1. Output Box
+2. Box to put in your Quests IP
+3. Box to put in your Backup Name
+4. Backup Button
+5. Advanced Backup Button
+6. Check to restore Songs
+7. Check to restore Playlists
+8. Check to restore Scores
+9. Check to restore Mods
+10. Check to restore Replays
+11. Check to restore Sounds
+12. Check to restore Mod Configs
+13. Check to restore Old Game Version (only Advanced Backups)
+14. Drop Down menu to select the Backup
+15. Restore Button
+
+#### Backup BMBF and Beat Saber
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility".Then click "Backup" and wait a few minutes until everything has finished.
+
+#### Backup game Version
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility".Then click "Advanced Backup" and wait a few minutes until everything has finished.
+
+#### Restore BMBF and Beat Saber
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility". Then Click the Boxes to choose what to restore and select a Backup in the dropdown Menu. After that click "Restore" and wait a few minutes until it has finished.
+</br>
+
+### Playlist Editor
+
+![Playlist Editor](https://github.com/ComputerElite/wiki/blob/main/BM/PlaylistEditor.png)
+
+1. Output Box
+2. Box to put in your Quests IP
+3. Button to load Playlists
+4. Button to save Changes
+5. Amount of Songs in all Playlists
+6. Playlist Selection
+7. Selected Playlist Cover
+8. Button to export a Playlist as BPList
+9. Box to type a Playlist Name for button 10 and 11
+10. Creates a new Playlist with the name of 9.
+11. Renames the selected Playlist to the same of 9.
+12. Deletes the selected Playlist
+13. Button to change the Cover of the selected Playlist
+14. Button to import a BPList
+15. Sort 21. by Name
+16. Sort 21. by Artist
+17. Sort 21. by Mapper
+18. Sort 31. by Name
+19. Sort 31. by Artist
+20. Sort 31. by Mapper
+21. Song list of selected Playlist
+22. Move All songs from 31. to 21.
+23. Move selected song of 31. to 21.
+24. Move all songs from 21. to 31.
+25. Move selected song from 21. to 31.
+26. Delete selected song of 21.
+27. Show selected song of 21. on [BeastSaber](https://bsaber.com)
+28. Show selected song of 21. on [BeatSaver](https://beatsaver.com)
+29. Search selected song of 21. on [ScoreSaber](https://new.scoresaber.com)
+30. Show selected song of 21. on [bs-viewer](https://skystudioapps.com/bs-viewer)
+31. Song list of Playlist for unsorted songs
+32. Amount of songs in 21.
+33. Amount of songs in 31.
+34. Song Cover of selected song in 21.
+35. Name of selected song in 21.
+36. Sub Name of selected song in 21.
+37. Artist of selected song in 21.
+38. Mapper of selected song in 21.
+39. ID of selected song in 21.
+
+**FOR ALL:** Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Playlist Editor". Then click "Load Playlists" if your Playlists aren't already loaded. The left Playlist is the one that's in BMBF and the right one is to put your songs when switching Playlists. Please check at the top of the page to see a description for each button. Press "Save Playlists" to commit your changes to BMBF.
+
+#### Edit Playlists
+You can move your songs with the buttons in the middle. Switch Playlist and move your songs.
+
+#### Delete Songs
+Select the song you want to delete and click the "delete song" button in the middle.
+
+#### Create new Playlist
+Type a Playlist name in the corresponding text box and then hit "Create new Playlist".
+
+#### Rename exiting Playlist
+Type a Playlist name in the corresponding text box, select the playlist you want to rename and hit "Rename Playlist".
+
+#### Export Playlist as BPList
+Select the Playlist you want to export and hit "Export Playlist as BPList"
+
+#### Import a BPList
+click the "Import BPList" button and follow the given instructions.
+
+#### Change Playlist Cover
+Select the Playlist where you want to change the cover and hit "Change Playlist Cover". Then select a new Cover.
+
+#### Delete Playlist
+Select the Playlist you want to delete and hit "Delete Playlist".
+
+#### Show anything of the song
+select the song you want and click any of the four buttons in the middle.
+
+### Quest Song Utilities
+
 ![QSU](https://github.com/ComputerElite/wiki/blob/main/BM/QSU.png)
 
 1. Output Box
@@ -112,99 +271,6 @@ Colors:
 18. Delete selected Playlist
 19. Make a BPList from the selected Playlist.
 
-![BBBU](https://github.com/ComputerElite/wiki/blob/main/BM/BBBU2.png)
-
-1. Output Box
-2. Box to put in your Quests IP
-3. Box to put in your Backup Name
-4. Backup Button
-5. Advanced Backup Button
-6. Check to restore Songs
-7. Check to restore Playlists
-8. Check to restore Scores
-9. Check to restore Mods
-10. Check to restore Replays
-11. Check to restore Sounds
-12. Check to restore Mod Configs
-13. Check to restore Old Game Version (only Advanced Backups)
-14. Drop Down menu to select the Backup
-15. Restore Button
-
-![BPLists](https://github.com/ComputerElite/wiki/blob/main/BM/BPLists2.png)
-
-1. Output Box
-2. Quest IP TextBox
-3. How many songs to download.
-4. From which user to download the Bookmarks.
-5. Button to install ranked Songs to your Quest.
-6. Install Bookmarked Songs from the User you specified.
-
-![Settings](https://github.com/ComputerElite/wiki/blob/main/BM/Support6.png)
-
-1. Output Box
-2. Quest IP TextBox
-3. Choose a Custom Background
-4. Reset the Custom Background
-5. Enable/Disable Custom Protocols
-6. Button to enable Beat Saver One Click Install
-7. Button to import Backups from BBBU if you just switched
-8. Button to import Backups from QSU if you just switched
-9. Button to enable adb windows. (not reccommended unless you are debugging)
-10. Toggle Keep Alive (wakes the quest from sleep every 15 seconds)
-
-### How-to
-## **For BMBF Manager to work properly you have to enable developer mode on your Quest. You can find a written guide [here](https://github.com/ComputerElite/wiki/wiki/Enable-Developer-Mode-for-OQ)**
-## The First Time you launch the program it asks you for administrative access. If you want the best support click yes. otherwise no. (can be changed any time in the settings)
-
-### Song Installing
-
-#### Install new Songs
-##### 1. Option
-Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Songs". Put a Search term in the box named "Search Term" and hit "Search". Select the Song you want from the list below. Then check if it is the right Song by clicking "See Song Metadata". If it is the right Song click "Install Song". The Song will install to your Quest.
-##### 2. Option
-Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Songs". Then go to [BeatSaver.com](https://beatsaver.com) and search for your Song. Put the Song Key shown in the Song Key box in the new window that appeared.
-
-![SongKey](https://github.com/ComputerElite/wiki/blob/main/BM/BeatSaver%20Key.png)
-
-Check if it is the right Song by clicking "See Song Metadata". If it is the right Song click "Install Song". The Song will install to your Quest.
-### Mod Installing
-#### Install new Mods
-Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Mods". Then choose a mod from the list and click "More Info", if you want more Info about the mod you choose. click "Install selected mod" once you selected a Mod. The Mod will install to your Quest.
-
-### Qosmetics Installing
-
-#### Install new Qosmetics
-Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Qosmetics". Then select the Qosmetic you want and click the corresponding "add to queue" button.
-
-**Note:** You need the Qosmetics mod which the program should install by itself for Qosmetics to work.
-
-### Install/Update BMBF
-Connect your Quest to your PC with a USB Cable and open "BMBF Manager.exe". Make sure you have unmodded Beat Saber (the one you download from the oculus store) and have at least opened it once. Then hit "Update/Install BMBF". Read the pop ups carefully and follow them.. After it has finished you are ready to go.
-
-### Switch between modded and unmodded Beat Saber
-Connect your Quest to your PC with a USB cable, open "BMBF Manager.exe" and hit "Switch between modded and unmodded Beat Saber". Wait a bit and you will be able to play multiplayer again/play again with mods and custom Songs.
-
-### Histsound Installing
-
-#### Install HitSounds
-Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install HitSounds". Then choose your desired sound via the choose button and then check the box which sound it should bee. Then hit the install button and the Song (and meybe the QuestSounds mod if you don't have it) will install.
-
-### BPList downloading
-#### Download BPLists
-Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Download BPLists". Then put in how many songs you want and click "Install ranked Songs from ScoreSaber" to get ranked songs from Scoresaber. The Songs will install to your Quest and you have to Click Sync to Beat Saber once it appears.
-
-### BMBF and Beat Saber Backup Utility
-#### Backup BMBF and Beat Saber
-Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility".Then click "Backup" and wait a few minutes until everything has finished.
-
-#### Backup game Version
-Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility".Then click "Advanced Backup" and wait a few minutes until everything has finished.
-
-#### Restore BMBF and Beat Saber
-Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility". Then Click the Boxes to choose what to restore and select a Backup in the dropdown Menu. After that click "Restore" and wait a few minutes until it has finished.
-</br>
-
-### Quest Song Utilities
 #### Save Songs
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Quest Song Utilities" Check "Auto Mode (Quest only)" (adb or SideQuest required). Then click start and wait a few minutes (about 1 - 6). After it has finished it'll let you know how many Songs it zipped.
 <br/>
@@ -234,6 +300,19 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Quest Song Utilities". Then click "Load Playlists". Then choose the Playlist you want to delete and click "Delete selected Playlists".
 <br/>
 <br/>
+
+![Settings](https://github.com/ComputerElite/wiki/blob/main/BM/Support6.png)
+
+1. Output Box
+2. Quest IP TextBox
+3. Choose a Custom Background
+4. Reset the Custom Background
+5. Enable/Disable Custom Protocols
+6. Button to enable Beat Saver One Click Install
+7. Button to import Backups from BBBU if you just switched
+8. Button to import Backups from QSU if you just switched
+9. Button to enable adb windows. (not reccommended unless you are debugging)
+10. Toggle Keep Alive (wakes the quest from sleep every 15 seconds)
 
 ### Custom Protocol
 current ones:
