@@ -156,6 +156,8 @@ Colors:
 ## **For BMBF Manager to work properly you have to enable developer mode on your Quest. You can find a written guide [here](https://github.com/ComputerElite/wiki/wiki/Enable-Developer-Mode-for-OQ)**
 ## The First Time you launch the program it asks you for administrative access. If you want the best support click yes. otherwise no. (can be changed any time in the settings)
 
+### Song Installing
+
 #### Install new Songs
 ##### 1. Option
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Songs". Put a Search term in the box named "Search Term" and hit "Search". Select the Song you want from the list below. Then check if it is the right Song by clicking "See Song Metadata". If it is the right Song click "Install Song". The Song will install to your Quest.
@@ -165,26 +167,33 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 ![SongKey](https://github.com/ComputerElite/wiki/blob/main/BM/BeatSaver%20Key.png)
 
 Check if it is the right Song by clicking "See Song Metadata". If it is the right Song click "Install Song". The Song will install to your Quest.
+### Mod Installing
 #### Install new Mods
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Mods". Then choose a mod from the list and click "More Info", if you want more Info about the mod you choose. click "Install selected mod" once you selected a Mod. The Mod will install to your Quest.
+
+### Qosmetics Installing
 
 #### Install new Qosmetics
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install Qosmetics". Then select the Qosmetic you want and click the corresponding "add to queue" button.
 
 **Note:** You need the Qosmetics mod which the program should install by itself for Qosmetics to work.
 
-#### Install/Update BMBF
+### Install/Update BMBF
 Connect your Quest to your PC with a USB Cable and open "BMBF Manager.exe". Make sure you have unmodded Beat Saber (the one you download from the oculus store) and have at least opened it once. Then hit "Update/Install BMBF". Read the pop ups carefully and follow them.. After it has finished you are ready to go.
 
-#### Switch between modded and unmodded Beat Saber
+### Switch between modded and unmodded Beat Saber
 Connect your Quest to your PC with a USB cable, open "BMBF Manager.exe" and hit "Switch between modded and unmodded Beat Saber". Wait a bit and you will be able to play multiplayer again/play again with mods and custom Songs.
+
+### Histsound Installing
 
 #### Install HitSounds
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Install HitSounds". Then choose your desired sound via the choose button and then check the box which sound it should bee. Then hit the install button and the Song (and meybe the QuestSounds mod if you don't have it) will install.
 
+### BPList downloading
 #### Download BPLists
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Download BPLists". Then put in how many songs you want and click "Install ranked Songs from ScoreSaber" to get ranked songs from Scoresaber. The Songs will install to your Quest and you have to Click Sync to Beat Saber once it appears.
 
+### BMBF and Beat Saber Backup Utility
 #### Backup BMBF and Beat Saber
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility".Then click "Backup" and wait a few minutes until everything has finished.
 
@@ -195,6 +204,7 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility". Then Click the Boxes to choose what to restore and select a Backup in the dropdown Menu. After that click "Restore" and wait a few minutes until it has finished.
 </br>
 
+### Quest Song Utilities
 #### Save Songs
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Quest Song Utilities" Check "Auto Mode (Quest only)" (adb or SideQuest required). Then click start and wait a few minutes (about 1 - 6). After it has finished it'll let you know how many Songs it zipped.
 <br/>
@@ -225,7 +235,7 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 <br/>
 <br/>
 
-#### Custom Protocol
+### Custom Protocol
 current ones:
 
 - Reliable:
