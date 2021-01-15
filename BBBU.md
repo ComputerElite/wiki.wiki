@@ -29,3 +29,6 @@ Pull and Push Playlist Covers, Scores, Sounds and Replays; Pull Songs and Mods; 
 - darkuni (helped me making the Playlist backuping and restoring possible. Check out his nice program: [Playlist Editor Pro](https://beatsaberquest.com/bmbf/my-tools/playlist-editor-pro/#:~:text=Playlist%20Editor%20Pro%20is%20a,details%20and%20download%20it%20here.))
 - rui2015 (helped testing the tool)
 - Bunny83 with [SimpleJSON.cs](https://github.com/Bunny83/SimpleJSON/blob/master/SimpleJSON.cs)
+
+## Writers
+- ComputerElite
