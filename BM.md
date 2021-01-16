@@ -73,7 +73,7 @@ Connect your Quest to your PC with a USB cable, open "BMBF Manager.exe" and hit 
 
 ### Song Installing
 
-![Songs](https://github.com/ComputerElite/wiki/blob/main/BM/Songs3.png)
+![Songs](https://github.com/ComputerElite/wiki/blob/main/BM/Songs4.png)
 
 1. Output Box
 2. Quest IP textBox
@@ -82,10 +82,11 @@ Connect your Quest to your PC with a USB cable, open "BMBF Manager.exe" and hit 
 5. Results Box
 6. Song Key Input (can be found on BeatSaver/Will be put in when selecting a Song)
 7. Button to see which song you choose
-8. Button to install the Song to your Quest
-9. Upload a zip to BMBF
-10. Shows current operation
-11. Progress of current operation
+8. Button to remove all downloads from the queue
+9. Button to install the Song to your Quest
+10. Upload a zip to BMBF
+11. Shows current operation
+12. Progress of current operation
 
 #### Install new Songs
 ##### 1. Option
