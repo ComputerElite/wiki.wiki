@@ -21,7 +21,7 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
    - [Backup BMBF and Beat Saber](#backup-bmbf-and-beat-saber)
    - [Backup game Version](#backup-game-version)
    - [Restore BMBF and Beat Saber](#restore-bmbf-and-beat-saber)
-- [Playlist Editor](#playlist-editor) (Note: available in the next update)
+- [Playlist Editor](#playlist-editor)
    - [Edit Playlists](#edit-playlists)
    - [Delete Songs](#delete-songs)
    - [Create new Playlist](#create-new-playlist)
@@ -216,7 +216,6 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 </br>
 
 ### Playlist Editor
-####  (Note: available in the next update)
 ![Playlist Editor](https://github.com/ComputerElite/wiki/blob/main/BM/PlaylistEditor.png)
 
 1. Output Box
