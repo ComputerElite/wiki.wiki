@@ -2,6 +2,16 @@
 If you **don't** have a PC and can't borrow one (please use [a PC instead](https://bsmg.wiki/quest-modding.html)) you can use your Android Phone.
 This guide orients itself a bit on the [BSMG wiki](https://bsmg.wiki/quest-modding.html) and will **NOT** cover how to maintain scores if you update
 
+## Overwiew
+- [Disclaimer](#disclaimer)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Enable Developer mode on your Quest](#enable-developer-mode-on-your-quest)
+- [Enable Developer mode on your Phone](#enable-developer-mode-on-your-phone)
+- [Enable USB debugging on your Phone](#enable-usb-debugging-on-your-phone)
+- [Installing BMBF](#installing-bmbf)
+- [Modding Beat Saber](#modding-beat-saber)
+
 ## Disclaimer
 By choosing to use mods, you understand that:
 
@@ -50,4 +60,7 @@ open it and allow file access after after starting it if it asks you. Now follow
 
 If at any point during the install process, you get the Restore App popup just click Close. This warning is more directed to pirated versions of the game so if you're just modding there will likely be no consequences for ignoring it.
 
-From here on you can follow the [official guide](https://bsmg.wiki/quest-modding.html#installing-mods)
+**From here on you can follow the [official guide](https://bsmg.wiki/quest-modding.html#installing-mods)**
+
+## Writers
+- ComputerElite
