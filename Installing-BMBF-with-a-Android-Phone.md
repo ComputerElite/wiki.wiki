@@ -1,5 +1,5 @@
 # Installing BMBF with a Android Phone
-If you **don't** have a PC and can't borrow one (please use [a PC instead](https://bsmg.wiki/quest-modding.html)) you can use your Android Phone.
+If you **don't** have a PC and **can't** borrow one (please use [a PC instead](https://bsmg.wiki/quest-modding.html)) you can use your Android Phone.
 This guide orients itself a bit on the [BSMG wiki](https://bsmg.wiki/quest-modding.html) and will **NOT** cover how to maintain scores if you update
 
 ## Overwiew
