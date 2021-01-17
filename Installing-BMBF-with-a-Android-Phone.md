@@ -47,7 +47,7 @@ Follow [this written guide](https://github.com/ComputerElite/wiki/wiki/Enable-De
 ## Installing BMBF
 After opening bugjaeger on your Phone connect your Quest with your phone. You should get a USB debuggine pop-up in your Quest. Allow it and maybe even make it always allow it. You should also get a pop-up on your Phone. Allow that too. Now if bugjaeger picks your Quest up you install the BMBF APK by doing following:
 
-![InstallAPK](https://github.com/ComputerElite/wiki/blob/main/bugjaeger/InstallAPK.png)
+<img src="https://github.com/ComputerElite/wiki/blob/main/bugjaeger/InstallAPK.png" height="800">
 
 After you pressed ok, allow file access and select the download APK file which should be labeled "com.weloveoculus.BMBF.apk". The apk file should now install to your Quest. Now make sure you ran Beat Saber once before progressing.
 
