@@ -79,6 +79,8 @@ You can always read the api endpoints [here](https://github.com/sidequestlegend/
 - Restore the last successfully synced Playlist "/beatsaber/config/restore"
 - Gets something idk what to do with. I think if a update is available "/mod/startupstatus"
 - syncsaber info "/beatsaber/sync" (get and set)
+- get local BMBF version "/version/local"
+- get latest version (entry 0 from https://bmbf.dev/stable/json) "/version/latest"
 ## Examples for POST request
 QuestIP is the IP of the Quest as a String
 ```csharp
