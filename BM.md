@@ -37,7 +37,8 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
    - [How to do Playlist Backups](#how-to-do-playlist-backups)
    - [How to restore Playlists](#how-to-restore-playlists)
    - [How to make BPLists from your Playlists](#how-to-make-bplists-from-your-playlists)
-   - [How to delete Playlists with the Songs](#how-to-delete-playlists-with-the-songs)
+   - [Correct invalid path](#correct-invalid-path)
+- [How to delete Playlists with the Songs](#how-to-delete-playlists-with-the-songs)
 - [Custom Protocol](#custom-protocol)
 
 ## How to use
@@ -187,7 +188,7 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 
 ### BMBF and Beat Saber Backup Utility
 
-![BBBU](https://github.com/ComputerElite/wiki/blob/main/BM/BBBU2.png)
+![BBBU](https://github.com/ComputerElite/wiki/blob/main/BM/BBBU3.png)
 
 1. Output Box
 2. Box to put in your Quests IP
@@ -201,9 +202,10 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 10. Check to restore Replays
 11. Check to restore Sounds
 12. Check to restore Mod Configs
-13. Check to restore Old Game Version (only Advanced Backups)
-14. Drop Down menu to select the Backup
-15. Restore Button
+13. Check to restore Qosmetics
+14. Check to restore Old Game Version (only Advanced Backups)
+15. Drop Down menu to select the Backup
+16. Restore Button
 
 #### Backup BMBF and Beat Saber
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility".Then click "Backup" and wait a few minutes until everything has finished.
@@ -289,7 +291,7 @@ select the song you want and click any of the four buttons in the middle.
 
 ### Quest Song Utilities
 
-![QSU](https://github.com/ComputerElite/wiki/blob/main/BM/QSU.png)
+![QSU](https://github.com/ComputerElite/wiki/blob/main/BM/QSU2.png)
 
 1. Output Box
 2. Choose your Source Folder
@@ -310,6 +312,7 @@ select the song you want and click any of the four buttons in the middle.
 17. drop down to choose the Playlist to delete
 18. Delete selected Playlist
 19. Make a BPList from the selected Playlist.
+20. Button to fix invalid paths
 
 #### Save Songs
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Quest Song Utilities" Check "Auto Mode (Quest only)" (adb or SideQuest required). Then click start and wait a few minutes (about 1 - 6). After it has finished it'll let you know how many Songs it zipped.
@@ -330,6 +333,9 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 
 #### How to restore Playlists
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Quest Song Utilities". Then choose the Backup in the drop down menu. Then press Restore Playlists.
+
+#### Correct invalid path
+Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Quest Song Utilities". Then choose the Backup in the drop down menu. Then press "check all songs for correct song folder" and wait a few minutes until it finished. (ignore not responding)
 
 **Note: No Songs get restored. Be sure that you have all Songs that you had when you made the Backup.**
 #### How to make BPLists from your Playlists
