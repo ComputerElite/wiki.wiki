@@ -86,7 +86,7 @@ QuestIP is the IP of the Quest as a String
 ```csharp
 WebClient client = new WebClient();
 JSONNode BMBFConfig = JSON.Parse(client.DownloadString("http://" + QuestIP + ":50000/host/beatsaber/config"));
-File.WriteAllText("config.json", BMBFCondig["Config"].ToString());
+File.WriteAllText("config.json", BMBFConfig["Config"].ToString());
 client.QueryString.Add("foo", "foo");
 client.UploadFile("http://" + IP + ":50000/host/beatsaber/config", "PUT", "config.json");
 client.UploadValues("http://" + QuestIP + ":50000/host/beatsaber/commitconfig", "POST", client.QueryString);
