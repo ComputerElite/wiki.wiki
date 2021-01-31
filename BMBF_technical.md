@@ -55,42 +55,45 @@ client.UploadFile("http://" + IP + ":50000/host/beatsaber/config", "PUT", exe + 
 BMBF holds a cached Config. If something that hasn't been registered yet (e. g. a new Song) then BMBF won't apply the config. BMBF also won't apply the config if you try to activate a mod and some other things.
 # API
 You can always read the api endpoints [here](https://github.com/sidequestlegend/BeatOn/blob/a80e21f9562641831f26a042e6d9a53c0ab4d9bc/BeatOn/Core/BeatOnCore.cs#L590) (Source Code of BeatON; the project BMBF is based on). Endpoints will start with "http://[IP of Quest]:50000/host". You can always get all information you need by a foreach loop in the config of BMBF.
-- BMBF config "/beatsaber/config" (get and set)
-- get Song cover "/beatsaber/song/cover?songid=[SongID]" (get image)
-- get Playlist Cover "/beatsaber/playlist/cover?playlistid=[PlaylistID]"
-- get Mod Cover "/beatsaber/mod/cover?modid=[ModID]"
-- upload a file (upload box) "/beatsaber/upload?overwrite"
-- commit config (sync to Beat Saber) "/beatsaber/commitconfig"
-- reload songs folder (if it's not just me reliability is only about 50% - 80%) "/beatsaber/reloadsongfolders"
-- get mod status (BMBF itself) "/mod/status"
-- get WebServer status "/mod/netinfo"
-- do step 1 of modding "/mod/install/step1"
-- do step 2 of modding "/mod/install/step2"
-- do step 3 of modding "/mod/install/step3"
-- not sure about that but I think it creates the CustomPlaylist Playlist with no Songs in it "/beatsaber/playlist/autocreate"
-- reset assets "/mod/resetassets"
-- uninstall BMBF/install unmodded Beat Saber "/mod/uninstallbeatsaber"
+- BMBF config "/beatsaber/config" (GET and PUT)
+- get Song cover "/beatsaber/song/cover?songid=[SongID]" (get image) (GET)
+- get Playlist Cover "/beatsaber/playlist/cover?playlistid=[PlaylistID]" (GET)
+- get Mod Cover "/beatsaber/mod/cover?modid=[ModID]" (GET)
+- upload a file (upload box) "/beatsaber/upload?overwrite" (POST)
+- commit config (sync to Beat Saber) "/beatsaber/commitconfig" (POST)
+- reload songs folder (if it's not just me reliability is only about 50% - 80%) "/beatsaber/reloadsongfolders" (POST)
+- get mod status (BMBF itself) "/mod/status" (GET)
+- get WebServer status "/mod/netinfo" (GET)
+- do step 1 of modding "/mod/install/step1" (POST)
+- do step 2 of modding "/mod/install/step2" (POST)
+- do step 3 of modding "/mod/install/step3" (POST)
+- not sure about that but I think it creates the CustomPlaylist Playlist with no Songs in it "/beatsaber/playlist/autocreate" (POST)
+- reset assets "/mod/resetassets" (POST)
+- uninstall BMBF/install unmodded Beat Saber "/mod/uninstallbeatsaber" (POST)
 - I think this deleted the config or sets it to nothing "/beatsaber/config" ('DELETE' action)
-- post logs "/mod/postlogs"
-- Mapping of Playlist covers "/mod/images"
-- Get Image by filename "/mod/image?filename=[filename]"
-- exit BMBF "/mod/exit"
-- I don't know what this does "/mod/package"
-- Restore the last successfully synced Playlist "/beatsaber/config/restore"
-- Gets something idk what to do with. I think if a update is available "/mod/startupstatus"
-- syncsaber info "/beatsaber/sync" (get and set)
-- get local BMBF version "/version/local"
-- get latest version (entry 0 from https://bmbf.dev/stable/json) "/version/latest"
-## Examples for POST request
+- post logs to BMBF Servers and clear the log "/mod/postlogs" (POST)
+- Mapping of Playlist covers "/mod/images" (GET)
+- Get Image by filename "/mod/image?filename=[filename]" (GET)
+- exit BMBF "/mod/exit" (POST)
+- Opens a package on android "/mod/package" (POST)
+- Restore the last successfully synced Playlist "/beatsaber/config/restore" (POST)
+- Gets something idk what to do with. I think if a update is available "/mod/startupstatus" (GET)
+- syncsaber info "/beatsaber/sync" (GET and POST)
+- get local BMBF version "/version/local" (GET)
+- get latest version (entry 0 from https://bmbf.dev/stable/json) "/version/latest" (GET)
+## Examples for request
 QuestIP is the IP of the Quest as a String
 ```csharp
-WebClient client = new WebClient()
+WebClient client = new WebClient();
+JSONNode BMBFConfig = JSON.Parse(client.DownloadString("http://" + QuestIP + ":50000/host/beatsaber/config"));
+File.WriteAllText("config.json", BMBFCondig["Config"].ToString());
 client.QueryString.Add("foo", "foo");
+client.UploadFile("http://" + IP + ":50000/host/beatsaber/config", "PUT", "config.json");
 client.UploadValues("http://" + QuestIP + ":50000/host/beatsaber/commitconfig", "POST", client.QueryString);
 
 /////////////////////////////////////////////////
 
-WebClient client = new WebClient()
+WebClient client = new WebClient();
 client.UploadData("http://" + QuestIP + ":50000/host/mod/install/step1", "POST", new byte[0]);
 ```
 
