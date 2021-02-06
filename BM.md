@@ -38,7 +38,9 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
    - [How to restore Playlists](#how-to-restore-playlists)
    - [How to make BPLists from your Playlists](#how-to-make-bplists-from-your-playlists)
    - [Correct invalid path](#correct-invalid-path)
-- [How to delete Playlists with the Songs](#how-to-delete-playlists-with-the-songs)
+   - [How to delete Playlists with the Songs](#how-to-delete-playlists-with-the-songs)
+- [Settings](#settings)
+   - [How to change the language](#how-to-change-the-language)
 - [Custom Protocol](#custom-protocol)
 
 ## How to use
@@ -347,7 +349,8 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 <br/>
 <br/>
 
-![Settings](https://github.com/ComputerElite/wiki/blob/main/BM/Support6.png)
+## Settings
+![Settings](https://github.com/ComputerElite/wiki/blob/main/BM/Support7.png)
 
 1. Output Box
 2. Quest IP TextBox
@@ -359,6 +362,10 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 8. Button to import Backups from QSU if you just switched
 9. Button to enable adb windows. (not reccommended unless you are debugging)
 10. Toggle Keep Alive (wakes the quest from sleep every 15 seconds)
+11. Select Language
+
+#### How to change the language
+Put your language file into the languages folder next to BMBF Manager. Then you should be able to select the language from the drop down in the settings menu.
 
 ### Custom Protocol
 current ones:
