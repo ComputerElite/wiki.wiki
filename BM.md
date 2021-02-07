@@ -376,7 +376,7 @@ Put your language file into the languages folder next to BMBF Manager. Then you 
 - Every translation is done ny free so don't exspect everything to be correct and exspect missing translations (Google Translate translation takes about 20 min so I won't translate every update in every language)
 
 #### Supported Languages
-- Current Update
+- Current Version
    - English (ComputerElite)
 - Next Update
    - French (translated by Google Translate)
