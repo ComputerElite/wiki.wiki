@@ -374,6 +374,7 @@ Put your language file into the languages folder next to BMBF Manager. Then you 
 **Note:**
 - Everything translated by Google translate might not fit in the UI until it's proofreaded by a human
 - Every translation is done ny free so don't exspect everything to be correct and exspect missing translations (Google Translate translation takes about 20 min so I won't translate every update in every language)
+- languages that start with `gt_` are (partially) translated by google translate
 
 #### Supported Languages
 - Current Version
