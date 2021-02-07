@@ -376,11 +376,13 @@ Put your language file into the languages folder next to BMBF Manager. Then you 
 - Every translation is done ny free so don't exspect everything to be correct and exspect missing translations (Google Translate translation takes about 20 min so I won't translate every update in every language)
 
 #### Supported Languages
-- English (ComputerElite)
-- French (translated by Google Translate)
-- German (translated by Google Translate, partially corrected by ComputerElite)
-- Danish (translated by Google Translate)
-- Simplified Chinese (translated by Google Translate)
+- Current Update
+   - English (ComputerElite)
+- Next Update
+   - French (translated by Google Translate)
+   - German (translated by Google Translate, partially corrected by ComputerElite)
+   - Danish (translated by Google Translate)
+   - Simplified Chinese (translated by Google Translate)
 
 #### How to start translating
 Read [this discussion on the GitHub repository](https://github.com/ComputerElite/BM/discussions/5)
