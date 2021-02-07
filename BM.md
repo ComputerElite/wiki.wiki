@@ -41,6 +41,9 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
    - [How to delete Playlists with the Songs](#how-to-delete-playlists-with-the-songs)
 - [Settings](#settings)
    - [How to change the language](#how-to-change-the-language)
+- [Languages](#languages)
+   - [Supported Languages](#supported-languages)
+   - [How to start translating](#how-to-start-translating)
 - [Custom Protocol](#custom-protocol)
 
 ## How to use
@@ -349,7 +352,7 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 <br/>
 <br/>
 
-## Settings
+### Settings
 ![Settings](https://github.com/ComputerElite/wiki/blob/main/BM/Support7.png)
 
 1. Output Box
@@ -366,6 +369,20 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 
 #### How to change the language
 Put your language file into the languages folder next to BMBF Manager. Then you should be able to select the language from the drop down in the settings menu.
+
+## Languages
+**Note:**
+- Everything translated by Google translate might not fit in the UI until it's proofreaded by a human
+- Every translation is done ny free so don't exspect everything to be correct and exspect missing translations (Google Translate translation takes about 20 min so I won't translate every update in every language)
+
+#### Supported Languages
+- English (ComputerElite)
+- French (translated by Google Translate)
+- German (translated by Google Translate, skimmed by ComputerElite)
+- Danish (translated by Google Translate)
+
+#### How to start translating
+Read [this discussion on the GitHub repository](https://github.com/ComputerElite/BM/discussions/5)
 
 ### Custom Protocol
 current ones:
