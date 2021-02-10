@@ -385,7 +385,6 @@ Put your language file into the languages folder next to BMBF Manager. Then you 
 #### Supported Languages
 - Current Version
    - English (ComputerElite)
-- Next Update
    - French (translated by Google Translate)
    - German (translated by Google Translate, partially corrected by ComputerElite)
    - Danish (translated by Google Translate)
