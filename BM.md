@@ -388,7 +388,7 @@ Put your language file into the languages folder next to BMBF Manager. Then you 
    - Simplified Chinese (translated by Google Translate)
 
 #### How to start translating
-Read [this discussion on the GitHub repository](https://github.com/ComputerElite/BM/discussions/5)
+**Read [this discussion on the GitHub repository](https://github.com/ComputerElite/BM/discussions/5)**
 
 ### Custom Protocol
 current ones:
