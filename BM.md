@@ -194,7 +194,7 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 
 ### BMBF and Beat Saber Backup Utility
 
-![BBBU](https://github.com/ComputerElite/wiki/blob/main/BM/BBBU3.png)
+![BBBU](https://github.com/ComputerElite/wiki/blob/main/BM/BBBU4.png)
 
 1. Output Box
 2. Box to put in your Quests IP
@@ -205,13 +205,10 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 7. Check to restore Playlists
 8. Check to restore Scores
 9. Check to restore Mods
-10. Check to restore Replays
-11. Check to restore Sounds
-12. Check to restore Mod Configs
-13. Check to restore Qosmetics
-14. Check to restore Old Game Version (only Advanced Backups)
-15. Drop Down menu to select the Backup
-16. Restore Button
+10. Check to restore ModData
+11. Check to restore Old Game Version (only Advanced Backups)
+12. Drop Down menu to select the Backup
+13. Restore Button
 
 #### Backup BMBF and Beat Saber
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "BMBF and Beat Saber Backup Utility".Then click "Backup" and wait a few minutes until everything has finished.
