@@ -51,7 +51,6 @@ The Utility to Install Songs, Install Mods, Install/Update BMBF, Install HitSoun
 
 ## How to use
 
-### How-to
 ## **For BMBF Manager to work properly you have to enable developer mode on your Quest. You can find a written guide [here](https://github.com/ComputerElite/wiki/wiki/Enable-Developer-Mode-for-OQ)**
 ## The First Time you launch the program it asks you for administrative access. If you want the best support click yes. otherwise no. (can be changed any time in the settings)
 
