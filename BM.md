@@ -427,9 +427,9 @@ bm://support/resetassets (executes reset assets in BMBF)
 
 - Used services
    - [Jellyfish with BeatSaver](https://beatsaver.com/) (Public song distributin service)
-   - [ScoreSaber Team](https://scoresaber.com/faq) (Leaderboards for Custom Songs)
-   - [QuestBoard Team](https://www.questmodding.com/) (Quest mods and more)
-   - [BeastSaber Team](https://bsaber.com/) (A place for articles, songs, playlists and more)
+   - [ScoreSaber Team](https://scoresaber.com/faq) with [ScoreSaber](https://new.scoresaber.com) (Leaderboards for Custom Songs)
+   - [QuestBoard Team with QuestBoard](https://www.questmodding.com/) (Quest mods and more)
+   - [BeastSaber Team with BeastSaber](https://bsaber.com/) (A place for articles, songs, playlists and more)
    - [All amazing modelers on Qosmetics](https://discord.gg/qosmetics) (All modelers which made the models in the Qosmetics section)
    - [SkyStudioApps](https://skystudioapps.com/) with [BS Viewer](https://skystudioapps.com/bs-viewer/) (Lets you view Beat Saber maps in your Browser)
 
