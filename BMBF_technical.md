@@ -98,4 +98,4 @@ client.UploadData("http://" + QuestIP + ":50000/host/mod/install/step1", "POST",
 ```
 
 ## Writers
-- ComputerElite
+- [ComputerElite](https://github.com/ComputerElite)
