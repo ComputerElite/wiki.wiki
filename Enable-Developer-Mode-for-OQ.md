@@ -51,4 +51,4 @@ Then you should be able to enable the developer mode in your Oculus app on your 
 ![EnableDevMode](https://github.com/ComputerElite/wiki/blob/main/BM/EnableDevMode.png)
 
 ## Writers
-- ComputerElite
+- [ComputerElite](https://github.com/ComputerElite)
