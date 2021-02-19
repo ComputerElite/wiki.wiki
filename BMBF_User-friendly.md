@@ -20,6 +20,7 @@ Download the latest Version of [BMBF Manager](https://github.com/ComputerElite/B
 To install BMBF manually follow [this official guide](https://bsmg.wiki/quest-modding.html). it work on Windows and Mac. If you run into any issues please send a message in Quest-Help on the [Beat Saber Modding group Discord Server](https://discord.gg/beatsabermods).
 # Using BMBF
 This needs to be written
+_Will it ever be written_
 
 ## Writers
-- ComputerElite
+- [ComputerElite](https://github.com/ComputerElite)
