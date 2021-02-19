@@ -63,4 +63,4 @@ If at any point during the install process, you get the Restore App popup just c
 **From here on you can follow the [official guide](https://bsmg.wiki/quest-modding.html#installing-mods)**
 
 ## Writers
-- ComputerElite
+- [ComputerElite](https://github.com/ComputerElite)
