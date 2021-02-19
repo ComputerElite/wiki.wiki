@@ -31,4 +31,4 @@ Pull and Push Playlist Covers, Scores, Sounds and Replays; Pull Songs and Mods; 
 - Bunny83 with [SimpleJSON.cs](https://github.com/Bunny83/SimpleJSON/blob/master/SimpleJSON.cs)
 
 ## Writers
-- ComputerElite
+- [ComputerElite](https://github.com/ComputerElite)
