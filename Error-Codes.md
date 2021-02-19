@@ -17,4 +17,4 @@
 | BM200 | Couldn't download a mod | Check if you can reach Discord and GitHub |
 
 ## Writers
-- ComputerElite
+- [ComputerElite](https://github.com/ComputerElite)
