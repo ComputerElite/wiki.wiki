@@ -439,4 +439,4 @@ pull and push files; uninstall and install Beat Saber; Downlaod BMBF; Install BM
 #### [Error Codes](https://github.com/ComputerElite/wiki/wiki/Error-Codes)
 
 ## Writers
-- ComputerElite
+- [ComputerElite](https://github.com/ComputerElite)
