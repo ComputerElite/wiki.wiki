@@ -358,7 +358,7 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 <br/>
 
 ### Settings
-![Settings](https://github.com/ComputerElite/wiki/blob/main/BM/Support7.png)
+![Settings](https://github.com/ComputerElite/wiki/blob/main/BM/Support9.png)
 
 1. Output Box
 2. Quest IP TextBox
@@ -370,7 +370,9 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 8. Button to import Backups from QSU if you just switched
 9. Button to enable adb windows. (not reccommended unless you are debugging)
 10. Toggle Keep Alive (wakes the quest from sleep every 15 seconds)
-11. Select Language
+11. Enable/Disable Discord rich presence
+12. Select Language
+13. Show credits
 
 #### How to change the language
 Put your language file into the languages folder next to BMBF Manager. Then you should be able to select the language from the drop down in the settings menu.
