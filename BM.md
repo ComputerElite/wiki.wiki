@@ -4,6 +4,7 @@ The utility to install songs, install mods, install/update BMBF, install HitSoun
 ## **Please note that BMBF Manager only works on Windows!**
 
 ## Overview
+- [Important](#important)
 - [Main Menu](#main-menu)
    - [Install/Update BMBF](#installupdate-bmbf)
    - [Switch between modded and unmodded Beat Saber](#switch-between-modded-and-unmodded-beat-saber)
@@ -50,10 +51,11 @@ The utility to install songs, install mods, install/update BMBF, install HitSoun
 - [Custom Protocol](#custom-protocol)
 - [Credits](#credits)
 
-## How to use
+## Important
 
 ## **For BMBF Manager to work properly you have to enable developer mode on your Quest. You can find a written guide [here](https://github.com/ComputerElite/wiki/wiki/Enable-Developer-Mode-for-OQ)**
 ## The First Time you launch the program it asks you for administrative access. If you want the best support click yes. otherwise no. (can be changed any time in the settings)
+## Don't put BMBF Manager into any Program directory unless you are willing to run it as Administrator every time. Put it in your downloads folder, documents folder or Desktop to name a few
 
 ### Main Menu
 
