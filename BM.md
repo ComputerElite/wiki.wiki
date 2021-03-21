@@ -1,7 +1,7 @@
 # BM [Download](https://github.com/ComputerElite/BM)
 The utility to install songs, install mods, install/update BMBF, install HitSounds, download automatically made playlists, get better support, switch between the modded and unmodded Beat Saber Version, do full backups, edit playlists, transfer your song library, install Qosmetics and way more
 
-## **Please note that BMBF Manager only works on Windows!**
+## **Please note that BMBF Manager only works natively on Windows!**
 
 ## Overview
 - [Important](#important)
