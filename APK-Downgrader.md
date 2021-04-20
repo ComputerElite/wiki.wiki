@@ -7,6 +7,7 @@ please note that the word `official` and `officially` are being used to represen
    - [How do I downgrade with one click?](#how-do-i-downgrade-with-one-click)
    - [How do I generate downgrade files?](#how-do-i-generate-downgrade-files)
 - [Errors](#errors)
+- [How does it work?](#how-does-it-work)
 - [How to get app removed from supported apps list](#get-own-app-removed-from-officially-supported-downgrades)
 - [Supported apps](#officially-supported-app-downgrades) (might be incomplete)
 ## Usage
@@ -53,12 +54,17 @@ _This error shouldn't appear anymore_
 ### `I'm sorry. Due to the source file having to be as big as the target one or bigger to not distribute game code I can't do that for you`
 Due to XOR-ing the files to generate downgrade files it is not possible to go from a e. g. 400MB file to a 500 MB file. As if so the downgrade file had to be 500 MB. But then the question comes how do I get from 400MB to 500MB without adding game code? Well the answer would be copying bytes. But I do not plan to implement that and just kepp this limitation.
 
-# Get own App removed from officially supported downgrades
+
+## How does it work?
+It XORs the 2 apks to get the differences. Then it just XORs your apk with the downgrading file and you get a downgraded apk without ever doenloading it's code. For more info read [this wikipedia article](https://en.wikipedia.org/wiki/One-time_pad) as it's based on One-time pads.
+
+## Get own App removed from officially supported downgrades
 Simply open an [GitHub Issue](https://github.com/ComputerElite/APKDowngrader/issues) and I'll remove all entries of your App as soon as possible and will reject further submissions for your App.
 _Please provide a way to verify you own the app_
 
-# Officially Supported App Downgrades
-## Beat Saber
+## Officially Supported App Downgrades
+### Beat Saber
+- Version 1.14.0 (SHA256 `dfa40268dad7f13cae15c66948f5714cb0f407aedb88387e06a873acf3aaa74f`) to 1.13.2 (SHA256 `29aa9a2511ccc6be634cd7887a273eb1b5538ed2ccb24442572adfa0e1e30854`)
 
 # Writers
 - ComputerElite
