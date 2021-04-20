@@ -1,6 +1,13 @@
 # APK Downgrader
+## Content
+- [Usage](#usage)
+   - [How do I downgrade if I have an APK?](#how-do-i-downgrade-if-i-have-an-apk)
+   - [How do I downgrade with one click?](#how-do-i-downgrade-with-one-click)
+   - [How do I generate downgrade files?](#how-do-i-generate-downgrade-files)
+- [Errors](#errors)
+- [How to get app removed from supported apps list](#get-own-app-removed-from-officially-supported-downgrades)
 ## Usage
-### How do I downgrade when I have an APK?
+### How do I downgrade if I have an APK?
 1. Open the program
 2. Select an APK you want to downgrade via `Choose APK`
 3. Put in the target version.
@@ -38,6 +45,10 @@ _This error shouldn't appear anymore_
 
 ### `I'm sorry. Due to the source file having to be as big as the target one or bigger to not distribute game code I can't do that for you`
 Due to XOR-ing the files to generate downgrade files it is not possible to go from a e. g. 400MB file to a 500 MB file. As if so the downgrade file had to be 500 MB. But then the question comes how do I get from 400MB to 500MB without adding game code? Well the answer would be copying bytes. But I do not plan to implement that and just kepp this limitation.
+
+# Get own App removed from officially supported downgrades
+Simply open an [GitHub Issue](https://github.com/ComputerElite/APKDowngrader/issues) and I'll remove all entries of your App as soon as possible and will reject further submissions for your App.
+_Please provide a way to verify you own the app_
 
 # Writers
 - ComputerElite
