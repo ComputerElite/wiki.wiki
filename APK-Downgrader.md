@@ -1,13 +1,19 @@
 # APK Downgrader
 ## [Download](https://github.com/ComputerElite/APKDowngrader)
 ## Content
+please note that the word `official` and `officially` are being used to represent that I/We have approved the downgrade to not be malicious and to work NOT that the app developers encourage downgrading or approved it.
 - [Usage](#usage)
    - [How do I downgrade if I have an APK?](#how-do-i-downgrade-if-i-have-an-apk)
    - [How do I downgrade with one click?](#how-do-i-downgrade-with-one-click)
    - [How do I generate downgrade files?](#how-do-i-generate-downgrade-files)
 - [Errors](#errors)
 - [How to get app removed from supported apps list](#get-own-app-removed-from-officially-supported-downgrades)
+- [Supported apps](#officially-supported-app-downgrades) (might be incomplete)
 ## Usage
+_This tool only works on Windows_
+
+**General Info:**
+If you want to downgrade an APK you need to get an downgrade file. You can get them from within the program when starting downgrading if the app and downgrade is oficially supported. Otherwise you have to ask someone **you can trust**
 ### How do I downgrade if I have an APK?
 1. Open the program
 2. Select an APK you want to downgrade via `Choose APK`
@@ -50,6 +56,9 @@ Due to XOR-ing the files to generate downgrade files it is not possible to go fr
 # Get own App removed from officially supported downgrades
 Simply open an [GitHub Issue](https://github.com/ComputerElite/APKDowngrader/issues) and I'll remove all entries of your App as soon as possible and will reject further submissions for your App.
 _Please provide a way to verify you own the app_
+
+# Officially Supported App Downgrades
+## Beat Saber
 
 # Writers
 - ComputerElite
