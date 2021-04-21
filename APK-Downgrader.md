@@ -1,7 +1,7 @@
 # APK Downgrader
 ## [Download](https://github.com/ComputerElite/APKDowngrader)
 ## Content
-please note that the word `official` and `officially` are being used to represent that I/We have approved the downgrade to not be malicious and to work NOT that the app developers encourage downgrading or approved it.
+Please note that the word `official` and `officially` are being used to represent that I/We have approved the downgrade to not be malicious and to work NOT that the app developers encourage downgrading or approved it.
 - [Usage](#usage)
    - [How do I downgrade if I have an APK?](#how-do-i-downgrade-if-i-have-an-apk)
    - [How do I downgrade with one click?](#how-do-i-downgrade-with-one-click)
