@@ -54,6 +54,9 @@ _This error shouldn't appear anymore_
 ### `I'm sorry. Due to the source file having to be as big as the target one or bigger to not distribute game code I can't do that for you`
 Due to XOR-ing the files to generate downgrade files it is not possible to go from a e. g. 400MB file to a 500 MB file. As if so the downgrade file had to be 500 MB. But then the question comes how do I get from 400MB to 500MB without adding game code? Well the answer would be copying bytes. But I do not plan to implement that and just kepp this limitation.
 
+### `An Error occured while getting the APK Version. proceeding anyways`
+If this error occurrs while using Auto Downgrade then put in your APK Version (the one which is currectly installed on your Android device). Then press Start Downgrade (Not Auto Downgrade). If no error occured then install `<appid>_<version>.apk`
+
 
 ## How does it work?
 It XORs the 2 apks to get the differences. Then it just XORs your apk with the downgrading file and you get a downgraded apk without ever doenloading it's code. For more info read [this wikipedia article](https://en.wikipedia.org/wiki/One-time_pad) as it's based on One-time pads.
