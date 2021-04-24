@@ -66,7 +66,7 @@ Simply open an [GitHub Issue](https://github.com/ComputerElite/APKDowngrader/iss
 _Please provide a way to verify you own the app_
 
 ## Officially Supported App Downgrades
-### Beat Saber
+### Beat Saber (`com.beatgames.beatsaber`)
 - 1.14.0 (SHA256 `dfa40268dad7f13cae15c66948f5714cb0f407aedb88387e06a873acf3aaa74f`) to 1.13.2 (SHA256 `cb3157ada1c97e496549ff902b20178f68d803dedd441b5b98c15f6dc3929240`)
 - 1.14.0 (SHA256 `dfa40268dad7f13cae15c66948f5714cb0f407aedb88387e06a873acf3aaa74f`) to 1.11.1 (SHA256 `64da96887ded46a440de7324ef7df733796b317122b7288215eb063831807303`)
 
