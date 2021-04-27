@@ -27,8 +27,7 @@ Do not attack the game developers for issues related to mods, and vice versa - m
 - A Cable to connect your Quest to your Phone (If your phone is somewhat new the charger that was included with your Quest should work)
 
 ## Installation
-1. Download the [bugjaeger app from the Google Play store](https://play.google.com/store/apps/details?id=eu.sisik.hackendebug&hl=gsw&gl=US)
-2. Download the newest [BMBF APK from bmbf.dev/stable](https://bmbf.dev/stable)
+1. Download the [SideQuest app from the Google Play store](https://play.google.com/store/apps/details?id=side.quest.mobile)
 
 ## Enable Developer mode on your Quest
 Follow [this written guide](https://github.com/ComputerElite/wiki/wiki/Enable-Developer-Mode-for-OQ)
@@ -45,11 +44,7 @@ Follow [this written guide](https://github.com/ComputerElite/wiki/wiki/Enable-De
 3. Activate USB debugging
 
 ## Installing BMBF
-After opening bugjaeger on your Phone connect your Quest with your phone. You should get a USB debugging pop-up in your Quest. Allow it and maybe even make it always allow it. You should also get a pop-up on your Phone. Allow that too. Now if bugjaeger picks your Quest up you install the BMBF APK by doing following:
-
-<img src="https://github.com/ComputerElite/wiki/blob/main/bugjaeger/InstallAPK.png" height="800">
-
-After you pressed ok, allow file access and select the download APK file which should be labeled "com.weloveoculus.BMBF.apk". The apk file should now install to your Quest. Now make sure you ran Beat Saber once before progressing.
+After opening SideQuest on your Phone connect your Quest with your phone via the USB Cord. You should get a USB debugging pop-up in your Quest. Allow it and maybe even make it always allow it. You should also get a pop-up on your Phone. Allow that too. Now if SideQuest picks your Quest up you should see the SideQuest logo with a green dot next to it at the bottom of your Screen. Then install BMBF by clicking the search icon on the top and search for `BMBF`. You should see a app with a unicorn as symbol. Tap on that and click `INSTALL TO HEADSET`. Afterwards you should have BMBF installed on your Quest and are ready to mod.
 
 ## Modding Beat Saber
 after successfully installing BMBF onto your Quest you should be able to find it in your Quests library under unknown sources.
