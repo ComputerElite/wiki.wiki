@@ -65,7 +65,7 @@ This means you have a version of your app installed which is newer than the one 
 It XORs the 2 apks to get the differences. Then it just XORs your apk with the downgrading file and you get a downgraded apk without ever doenloading it's code. For more info read [this wikipedia article](https://en.wikipedia.org/wiki/One-time_pad) as it's based on One-time pads.
 
 ## Get own App removed from officially supported downgrades
-Simply open an [GitHub Issue](https://github.com/ComputerElite/APKDowngrader/issues) and I'll remove all entries of your App as soon as possible and will reject further submissions for your App.
+Simply open an [GitHub Issue](https://github.com/ComputerElite/APKDowngrader/issues/new?assignees=ComputerElite&labels=App+Removal&template=app-removal.md&title=%5BApp+Removal%5D) and I'll remove all entries of your App as soon as possible and will reject further submissions for your App.
 _Please provide a way to verify you own the app_
 
 ## Officially Supported App Downgrades
