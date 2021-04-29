@@ -57,6 +57,9 @@ Due to XOR-ing the files to generate downgrade files it is not possible to go fr
 ### `An Error occured while getting the APK Version. proceeding anyways`
 If this error occurrs while using Auto Downgrade then put in your APK Version (the one which is currectly installed on your Android device). Then press Start Downgrade (Not Auto Downgrade). If no error occured then install `<appid>_<version>.apk`
 
+### `INSTALL_FAILED_VERSION_DOWNGRADE` on Sidequest
+This means you have a version of your app installed which is newer than the one you want to install. Simply uninstall your app before trying to install the downgraded apk (Note: without creating an Game Data Backup in the apps section of Sidequest first you may loose game progress)
+
 
 ## How does it work?
 It XORs the 2 apks to get the differences. Then it just XORs your apk with the downgrading file and you get a downgraded apk without ever doenloading it's code. For more info read [this wikipedia article](https://en.wikipedia.org/wiki/One-time_pad) as it's based on One-time pads.
