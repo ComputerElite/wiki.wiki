@@ -1,5 +1,5 @@
 # APK Downgrader
-## [Download](https://github.com/ComputerElite/APKDowngrader)
+## [Download](https://github.com/ComputerElite/APKDowngrader/releases)
 ## Content
 Please note that the word `official` and `officially` are being used to represent that I/We have approved the downgrade to not be malicious and to work NOT that the app developers encourage downgrading or approved it.
 - [Usage](#usage)
