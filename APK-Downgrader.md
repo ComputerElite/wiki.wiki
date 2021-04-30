@@ -2,6 +2,7 @@
 ## [Download](https://github.com/ComputerElite/APKDowngrader/releases)
 ## Content
 Please note that the word `official` and `officially` are being used to represent that I/We have approved the downgrade to not be malicious and to work NOT that the app developers encourage downgrading or approved it.
+- [Disclaimer](#disclaimer)
 - [Usage](#usage)
    - [How do I downgrade if I have an APK?](#how-do-i-downgrade-if-i-have-an-apk)
    - [How do I downgrade with one click?](#how-do-i-downgrade-with-one-click)
@@ -11,6 +12,10 @@ Please note that the word `official` and `officially` are being used to represen
 - [How to get app removed from supported apps list](#get-own-app-removed-from-officially-supported-downgrades)
 - [Supported apps](#officially-supported-app-downgrades) (might be incomplete)
 - [XDelta3](#xdelta3)
+## Disclaimer
+- No one has been banned for downgrading on Oculus Quest yet but it might be able with a very little chance.
+- Downgrades can exist which can convert apps to malicious apps. The ones which come with the program are being actively checked.
+- Not every app can be downgraded to any version as you need downgrade files, which are provided for some apps (See [Supported apps](#officially-supported-app-downgrades))
 ## Usage
 _This tool only works on Windows_
 
