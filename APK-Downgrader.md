@@ -37,7 +37,8 @@ Now it'll downgrade and install.
 3. Hold shift while clicking `Choose APK`
 4. Select the apks
 5. Click Start Downgrade
-A file named `<Package ID>_<VERSION>TO<VERSION>.decr` will be nextto the exe and in versions.json will now be metadata to the downgrade file
+6. A message box will appear. Click yes if you have no idea what it means
+A file named `<Package ID>_<VERSION>TO<VERSION>.decr` or `<Package ID>_<VERSION>TO<VERSION>.xdelta3` will be in DowngradeFiles next to the exe and in versions.json will now be metadata to the downgrade file
 
 ## Errors
 ### `The Version downgrade isn't available for those versions.`
