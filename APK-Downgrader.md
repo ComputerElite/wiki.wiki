@@ -10,6 +10,7 @@ Please note that the word `official` and `officially` are being used to represen
 - [How does it work?](#how-does-it-work)
 - [How to get app removed from supported apps list](#get-own-app-removed-from-officially-supported-downgrades)
 - [Supported apps](#officially-supported-app-downgrades) (might be incomplete)
+- [XDelta3](#xdelta3)
 ## Usage
 _This tool only works on Windows_
 
@@ -57,12 +58,16 @@ Due to XOR-ing the files to generate downgrade files it is not possible to go fr
 ### `An Error occured while getting the APK Version. proceeding anyways`
 If this error occurrs while using Auto Downgrade then put in your APK Version (the one which is currectly installed on your Android device). Then press Start Downgrade (Not Auto Downgrade). If no error occured then install `<appid>_<version>.apk`
 
+### `XDelta3 was unable to downgrade your APK.` or `XDelta3 was unable to create a downgrade.`
+Something went wrong somewhere. I can#t really help there without chatting with you.
+
 ### `INSTALL_FAILED_VERSION_DOWNGRADE` on Sidequest
 This means you have a version of your app installed which is newer than the one you want to install. Simply uninstall your app before trying to install the downgraded apk (Note: without creating an Game Data Backup in the apps section of Sidequest first you may loose game progress)
 
 
 ## How does it work?
-It XORs the 2 apks to get the differences. Then it just XORs your apk with the downgrading file and you get a downgraded apk without ever doenloading it's code. For more info read [this wikipedia article](https://en.wikipedia.org/wiki/One-time_pad) as it's based on One-time pads.
+a) It XORs the 2 apks to get the differences. Then it just XORs your apk with the downgrading file and you get a downgraded apk without ever downloading it's code. For more info read [this wikipedia article](https://en.wikipedia.org/wiki/One-time_pad) as it's based on One-time pads.
+b) Some downgrades (especially the newer ones) use [XDelta3](https://github.com/jmacd/xdelta-gpl) to downgrade your App. This has advantages like faster downgrading and a smaller file size for the downgrade.
 
 ## Get own App removed from officially supported downgrades
 Simply open an [GitHub Issue](https://github.com/ComputerElite/APKDowngrader/issues/new?assignees=ComputerElite&labels=App+Removal&template=app-removal.md&title=%5BApp+Removal%5D) and I'll remove all entries of your App as soon as possible and will reject further submissions for your App.
@@ -74,6 +79,9 @@ _Please provide a way to verify you own the app_
 - 1.14.0 (SHA256 `dfa40268dad7f13cae15c66948f5714cb0f407aedb88387e06a873acf3aaa74f`) to 1.13.2 (SHA256 `cb3157ada1c97e496549ff902b20178f68d803dedd441b5b98c15f6dc3929240`)
 - 1.14.0 (SHA256 `dfa40268dad7f13cae15c66948f5714cb0f407aedb88387e06a873acf3aaa74f`) to 1.12.1 (SHA `ec28fc190c7a3e7e86049e6711eb969f18e0a496f8c7541d10e402adf42044c7`)
 - 1.14.0 (SHA256 `dfa40268dad7f13cae15c66948f5714cb0f407aedb88387e06a873acf3aaa74f`) to 1.11.1 (SHA256 `64da96887ded46a440de7324ef7df733796b317122b7288215eb063831807303`)
+
+# XDelta3
+Also thank the creators of [XDelta3](https://github.com/jmacd/xdelta-gpl) as their tool is also used to create downgrades and downgrade your APK depending on which app and version you're downgrading.
 
 # Writers
 - [ComputerElite](https://github.com/ComputerElite)
