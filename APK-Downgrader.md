@@ -41,28 +41,28 @@ Now it'll downgrade and install.
 A file named `<Package ID>_<VERSION>TO<VERSION>.decr` or `<Package ID>_<VERSION>TO<VERSION>.xdelta3` will be in DowngradeFiles next to the exe and in versions.json will now be metadata to the downgrade file
 
 ## Errors
-### `The Version downgrade isn't available for those versions.`
+#### `The Version downgrade isn't available for those versions.`
 This means the downgrading of this app and version to the target version hasn't been checked by trusted people.
 It is possible by adding a version to `versions.json` (For that you need some knowledge).
 
-### `You haven't got <filename> to downgrade your App.`
+#### `You haven't got <filename> to downgrade your App.`
 This means the downgrading of this app and version to the target version has been checked by trusted people but you don't have the downgrading file.
 You should get a prompt where you can download the file if the download link has been added to the downgrade entry.
 
-### `File is used by another process` aka long fat error
+#### `File is used by another process` aka long fat error
 Restart the program, selct and apk and then **wait 30 seconds before starting to downgrade**. The Error might not come anymore.
 _This error shouldn't appear anymore_
 
-### `I'm sorry. Due to the source file having to be as big as the target one or bigger to not distribute game code I can't do that for you`
+#### `I'm sorry. Due to the source file having to be as big as the target one or bigger to not distribute game code I can't do that for you`
 Due to XOR-ing the files to generate downgrade files it is not possible to go from a e. g. 400MB file to a 500 MB file. As if so the downgrade file had to be 500 MB. Try creating the downgrade file with the XDelta3 option,
 
-### `An Error occured while getting the APK Version. proceeding anyways`
+#### `An Error occured while getting the APK Version. proceeding anyways`
 If this error occurrs while using Auto Downgrade then put in your APK Version (the one which is currectly installed on your Android device). Then press Start Downgrade (Not Auto Downgrade). If no error occured then install `<appid>_<version>.apk`
 
-### `XDelta3 was unable to downgrade your APK.` or `XDelta3 was unable to create a downgrade.`
+#### `XDelta3 was unable to downgrade your APK.` or `XDelta3 was unable to create a downgrade.`
 Something went wrong somewhere. I can#t really help there without chatting with you.
 
-### `INSTALL_FAILED_VERSION_DOWNGRADE` on Sidequest
+#### `INSTALL_FAILED_VERSION_DOWNGRADE` on Sidequest
 This means you have a version of your app installed which is newer than the one you want to install. Simply uninstall your app before trying to install the downgraded apk (Note: without creating an Game Data Backup in the apps section of Sidequest first you may loose game progress)
 
 
