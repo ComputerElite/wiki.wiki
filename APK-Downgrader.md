@@ -21,7 +21,7 @@ If you want to downgrade an APK you need to get an downgrade file. You can get t
 2. Select an APK you want to downgrade via `Choose APK`
 3. Put in the target version.
 4. Now either check if you can downgrade or click start downgrade (both will check).
-You now have an APK Named `<Package ID>_<Target Version>.apk` next to the exe you can install
+You now have an APK Named `<Package ID>_<Target Version>.apk` next to the exe in `DowngradedAPKs` you can install (afterwards it'll also get selected)
 
 ### How do I downgrade with one click?
 1. Open the program and close it
