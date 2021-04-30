@@ -82,7 +82,7 @@ _Please provide a way to verify you own the app_
 - 1.14.0 (SHA256 `dfa40268dad7f13cae15c66948f5714cb0f407aedb88387e06a873acf3aaa74f`) to 1.11.1 (SHA256 `64da96887ded46a440de7324ef7df733796b317122b7288215eb063831807303`)
 
 # XDelta3
-Also thank the creators of [XDelta3](https://github.com/jmacd/xdelta-gpl) as their tool is also used to create downgrades and downgrade your APK depending on which app and version you're downgrading.
+Thanks to the creators of [XDelta3](https://github.com/jmacd/xdelta-gpl) as their tool is also used to create downgrades and downgrade your APK depending on which app and version you're downgrading.
 
 # Writers
 - [ComputerElite](https://github.com/ComputerElite)
