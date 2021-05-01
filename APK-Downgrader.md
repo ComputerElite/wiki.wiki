@@ -10,6 +10,7 @@ Please note that the word `official` and `officially` are being used to represen
 - [Errors](#errors)
 - [How does it work?](#how-does-it-work)
 - [How to get app removed from supported apps list](#get-own-app-removed-from-officially-supported-downgrades)
+- [Submit Downgrade](#submit-downgrade)
 - [Supported apps](#officially-supported-app-downgrades) (might be incomplete)
 - [XDelta3](#xdelta3)
 ## Disclaimer
@@ -78,6 +79,9 @@ b) Some downgrades (especially the newer ones) use [XDelta3](https://github.com/
 ## Get own App removed from officially supported downgrades
 Simply open an [GitHub Issue](https://github.com/ComputerElite/APKDowngrader/issues/new?assignees=ComputerElite&labels=App+Removal&template=app-removal.md&title=%5BApp+Removal%5D) and I'll remove all entries of your App as soon as possible and will reject further submissions for your App.
 _Please provide a way to verify you own the app_
+
+## Submit Downgrade
+First [create your downgrade](#how-do-i-generate-downgrade-files). Then find the downgrade in versions.json and either [open a pull request](https://github.com/ComputerElite/APKDowngrader/compare) or [open an issue](https://github.com/ComputerElite/APKDowngrader/issues/new?assignees=ComputerElite&labels=Downgrade+addition&template=downgrade_addition.md&title=%5BDowngrade+Addition%5D)
 
 ## Officially Supported App Downgrades
 ### Beat Saber (`com.beatgames.beatsaber`)
