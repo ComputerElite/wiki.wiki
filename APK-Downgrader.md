@@ -73,8 +73,8 @@ This means you have a version of your app installed which is newer than the one 
 
 
 ## How does it work?
-a) It XORs the 2 apks to get the differences. Then it just XORs your apk with the downgrading file and you get a downgraded apk without ever downloading it's code. For more info read [this wikipedia article](https://en.wikipedia.org/wiki/One-time_pad) as it's based on One-time pads.
-b) Some downgrades (especially the newer ones) use [XDelta3](https://github.com/jmacd/xdelta-gpl) to downgrade your App. This has advantages like faster downgrading and a smaller file size for the downgrade.
+a) It XORs the 2 apks to get the differences. Then it just XORs your apk with the downgrading file and you get a downgraded apk without ever downloading it's code. For more info read [this wikipedia article](https://de.wikipedia.org/wiki/Exklusiv-Oder-Gatter) as it's based on XOR (**Note:** this method may contain a small amount of game code. e. g. Beat Saber 1.15.0 to 1.13.2 contains `8.765.543` bytes of code scattered around the downgrade file. The total size is `579.562.808` bytes (`~1,5124 %`)).
+b) Some downgrades (especially the newer ones) use [XDelta3](https://github.com/jmacd/xdelta-gpl) to downgrade your App. This has advantages like faster downgrading and a smaller file size for the downgrade. (No game code in the file as the bytes just get moved around instad of changed)
 
 ## Get own App removed from officially supported downgrades
 Simply open an [GitHub Issue](https://github.com/ComputerElite/APKDowngrader/issues/new?assignees=ComputerElite&labels=App+Removal&template=app-removal.md&title=%5BApp+Removal%5D) and I'll remove all entries of your App as soon as possible and will reject further submissions for your App.
