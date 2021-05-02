@@ -68,7 +68,7 @@ If this error occurrs while using Auto Downgrade then put in your APK Version (t
 #### `XDelta3 was unable to downgrade your APK.` or `XDelta3 was unable to create a downgrade.`
 Something went wrong somewhere. I can#t really help there without chatting with you.
 
-#### `INSTALL_FAILED_VERSION_DOWNGRADE` on Sidequest
+#### `INSTALL_FAILED_VERSION_DOWNGRADE` on Sidequest or ADB
 This means you have a version of your app installed which is newer than the one you want to install. Simply uninstall your app before trying to install the downgraded apk (Note: without creating an Game Data Backup in the apps section of Sidequest first you may loose game progress)
 
 
