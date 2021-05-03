@@ -4,6 +4,7 @@
 Please note that the word `official` and `officially` are being used to represent that I/We have approved the downgrade to not be malicious and to work NOT that the app developers encourage downgrading or approved it.
 - [Disclaimer](#disclaimer)
 - [Usage](#usage)
+   - [Setup the program](#setup-the-program)
    - [How do I downgrade if I have an APK?](#how-do-i-downgrade-if-i-have-an-apk)
    - [How do I downgrade with one click?](#how-do-i-downgrade-with-one-click)
    - [How do I generate downgrade files?](#how-do-i-generate-downgrade-files)
@@ -22,6 +23,10 @@ _This tool only works on Windows_
 
 **General Info:**
 If you want to downgrade an APK you need to get an downgrade file. You can get them from within the program when starting downgrading if the app and downgrade is oficially supported. Otherwise you have to ask someone **you can trust**
+### Setup the program
+1. [Download the newest `APK.Downgrader.zip` file](https://github.com/ComputerElite/APKDowngrader/releases)
+2. once you downloaded the zip right click it in your download folder and click `Extract all`. Then ok and a window should appear in which you can see the exe file for the APK Downgrader
+You now set it up successfully.
 ### How do I downgrade if I have an APK?
 1. Open the program
 2. Select an APK you want to downgrade via `Choose APK`
