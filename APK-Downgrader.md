@@ -89,6 +89,7 @@ _Please provide a way to verify you own the app_
 First [create your downgrade](#how-do-i-generate-downgrade-files). Then find the downgrade in versions.json and either [open a pull request](https://github.com/ComputerElite/APKDowngrader/compare) or [open an issue](https://github.com/ComputerElite/APKDowngrader/issues/new?assignees=ComputerElite&labels=Downgrade+addition&template=downgrade_addition.md&title=%5BDowngrade+Addition%5D)
 
 ## Officially Supported App Downgrades
+Be sure to read [the instructions to downgrade and add the files](#usage) first
 ### Beat Saber (`com.beatgames.beatsaber`)
 - 1.15.0 (SHA256 `0322e433369e45f793f2a90a6183a77eb7f85954384e7bd018c11001db03293d`) to 1.14.0 (SHA256 `dfa40268dad7f13cae15c66948f5714cb0f407aedb88387e06a873acf3aaa74f`)
 - 1.15.0 (SHA256 `0322e433369e45f793f2a90a6183a77eb7f85954384e7bd018c11001db03293d`) to 1.13.2 (SHA256 `cb3157ada1c97e496549ff902b20178f68d803dedd441b5b98c15f6dc3929240`)
