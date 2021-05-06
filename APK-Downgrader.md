@@ -90,6 +90,7 @@ _Please provide a way to verify you own the app_
 
 ## Submit Downgrade
 First [create your downgrade](#how-do-i-generate-downgrade-files). Then find the downgrade in versions.json and either [open a pull request](https://github.com/ComputerElite/APKDowngrader/compare) or [open an issue](https://github.com/ComputerElite/APKDowngrader/issues/new?assignees=ComputerElite&labels=Downgrade+addition&template=downgrade_addition.md&title=%5BDowngrade+Addition%5D)
+_I suggest using Google Drive or Dropbox to upload the downgrades as those allow export of a direct download link so it's easier for users_
 
 ## Officially Supported App Downgrades
 Be sure to read [the instructions to downgrade and add the files](#usage) first
