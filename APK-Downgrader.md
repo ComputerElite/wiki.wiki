@@ -23,6 +23,8 @@ _This tool only works on Windows_
 
 **General Info:**
 If you want to downgrade an APK you need to get an downgrade file. You can get them from within the program when starting downgrading if the app and downgrade is oficially supported. Otherwise you have to ask someone **you can trust**
+
+If the program freezes at any point in time don't worry. This means it's doing stuff. Just don't close it
 ### Setup the program
 1. [Download the newest `APK.Downgrader.zip` file](https://github.com/ComputerElite/APKDowngrader/releases)
 2. once you downloaded the zip right click it in your download folder and click `Extract all`. Then ok and a window should appear in which you can see the exe file for the APK Downgrader
@@ -32,6 +34,8 @@ You now set it up successfully.
 2. Select an APK you want to downgrade via `Choose APK`
 3. Put in the target version.
 4. Now either check if you can downgrade or click start downgrade (both will check).
+5. You may get an window asking you to download an file. Click ok and download the file. Afterwards move it into the DowngradeFiles folder. (for some files the program will download all by itself after you gave it permission)
+
 You now have an APK Named `<Package ID>_<Target Version>.apk` next to the exe in `DowngradedAPKs` you can install (afterwards it'll also get selected). Make sure to uninstall your current version of the app do you don't get [INSTALL_FAILED_VERSION_DOWNGRADE](#install_failed_version_downgrade-on-sidequest-or-adb)
 
 ### How do I downgrade with one click?
@@ -40,6 +44,7 @@ You now have an APK Named `<Package ID>_<Target Version>.apk` next to the exe in
 3. Open the program again and connect your Android Device (e. g. Oculus Quest, Android Phone)
 4. Put in your target version
 6. Press `Auto Downgrade`
+7. You may get an window asking you to download an file. Click ok and download the file. Afterwards move it into the DowngradeFiles folder. (for some files the program will download all by itself after you gave it permission)
 Now it'll downgrade and install.
 
 ### How do I generate downgrade files?
