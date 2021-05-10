@@ -2,6 +2,8 @@
 ## [Download](https://github.com/ComputerElite/APKDowngrader/releases)
 ## Content
 Please note that the word `official` and `officially` are being used to represent that I/We have approved the downgrade to not be malicious and to work NOT that the app developers encourage downgrading or approved it.
+
+_A video guide is being worked on. It'll be added here once completed_
 - [Disclaimer](#disclaimer)
 - [Usage](#usage)
    - [Setup the program](#setup-the-program)
