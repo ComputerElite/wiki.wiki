@@ -67,6 +67,11 @@ It is possible by adding a version to `versions.json` (For that you need some kn
 This means the downgrading of this app and version to the target version has been checked by trusted people but you don't have the downgrading file.
 You should get a prompt where you can download the file if the download link has been added to the downgrade entry.
 
+#### `Your APK doesn't match the hash [...] from the apk the person who made the downgrade file has.`
+Now two things can happen
+a) The downgrade uses XDelta which prevents APK Downgrader from continuing
+b) The downgrade uses the old XOR method so you can continue. But the chance is low that it'll work.
+
 #### `File is used by another process` aka long fat error
 Restart the program, selct and apk and then **wait 30 seconds before starting to downgrade**. The Error might not come anymore.
 _This error shouldn't appear anymore_
