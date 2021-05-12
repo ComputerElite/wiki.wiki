@@ -71,6 +71,7 @@ You should get a prompt where you can download the file if the download link has
 Now two things can happen
 a) The downgrade uses XDelta which prevents APK Downgrader from continuing
 b) The downgrade uses the old XOR method so you can continue. But the chance is low that it'll work.
+You might be able to fix this by getting a fresh copy of the APK
 
 #### `File is used by another process` aka long fat error
 Restart the program, selct and apk and then **wait 30 seconds before starting to downgrade**. The Error might not come anymore.
