@@ -47,6 +47,7 @@ You now have an APK Named `<Package ID>_<Target Version>.apk` next to the exe in
 4. Put in your target version
 6. Press `Auto Downgrade`
 7. You may get an window asking you to download an file. Click ok and download the file. Afterwards move it into the DowngradeFiles folder. (for some files the program will download all by itself after you gave it permission)
+8. You'll be asked if you want to keep your app data. This contains scores, saves, ... Press yes if you want to keep them
 Now it'll downgrade and install.
 
 ### How do I generate downgrade files?
@@ -109,6 +110,7 @@ _I suggest using Google Drive or Dropbox to upload the downgrades as those allow
 Be sure to read [the instructions to downgrade and add the files](#usage) first
 
 Btw don't forget: You can downgrade an downgraded APK as well (e.g. downgrade from BS 1.15.0 t0 BS 1.14.0 and then from BS 1.14.0 to 1.12.1)
+You can also see the supported versions in the program.
 ### Beat Saber (`com.beatgames.beatsaber`)
 - 1.15.0 (SHA256 `0322e433369e45f793f2a90a6183a77eb7f85954384e7bd018c11001db03293d`) to 1.14.0 (SHA256 `dfa40268dad7f13cae15c66948f5714cb0f407aedb88387e06a873acf3aaa74f`)
 - 1.15.0 (SHA256 `0322e433369e45f793f2a90a6183a77eb7f85954384e7bd018c11001db03293d`) to 1.13.2 (SHA256 `cb3157ada1c97e496549ff902b20178f68d803dedd441b5b98c15f6dc3929240`)
