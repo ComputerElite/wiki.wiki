@@ -22,7 +22,7 @@ Video Tutorial: https://www.youtube.com/watch?v=28O0ZFeS49w
 - Downgrades can exist which can convert apps to malicious apps. The ones which come with the program are being actively checked.
 - Not every app can be downgraded to any version as you need downgrade files, which are provided for some apps (See [Supported apps](#officially-supported-app-downgrades))
 ## Usage
-_This tool only works on Windows_
+If you are not using Windows use [the Web Version of APK Downgrader](https://computerelite.github.io/tools/APK_Downgrader_Web/APKDowngrader.html) instead. I can only downgrade but is better than nothing.
 
 **General Info:**
 If you want to downgrade an APK you need to get an downgrade file. You can get them from within the program when starting downgrading if the app and downgrade is oficially supported. Otherwise you have to ask someone **you can trust**
