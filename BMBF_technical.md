@@ -1,8 +1,10 @@
 # BMBF
 This goes over the workings in BMBF and **NOT** about how to use BMBF. It might get added later on. All the example code in here is made in C# with [SimpleJSON.cs](https://github.com/Bunny83/SimpleJSON/blob/master/SimpleJSON.cs) by [Bunny83](https://github.com/Bunny83)
+This is for BMBF 1.15.0 and up. Check history for older Versions
 # Overview
 - [Where is the Data Saved?](#where-is-the-data-saved)
   - [Beat Saber folder](#beat-saber-folder)
+  - [Beat Saber folder](#moddata-folder)
   - [BMBFData folder](#bmbfdata-folder)
 - [How to alter the BMBF config](#how-to-alter-the-bmbf-config)
   - [Why does BMBF reject my config?](#why-does-bmbf-reject-my-config)
@@ -12,28 +14,32 @@ This goes over the workings in BMBF and **NOT** about how to use BMBF. It might 
 Where does BMBF Save which Data? Some Data is saved in the BMBFData Folder and Some in the BeatSaber folder. Which is where will get covered here.
 ## Beat Saber folder
 The Beat Saber folder is at "/sdcard/Android/data/com.beatgames.beatsaber/files". I'll be saying the folder structure from this folder.
-In the it most things data that is retained between launches of the game is stored. Most mods also save their data that they generate/use in this folder.
+In the it data is retained between launches of the game but not reinstalls.
 - activated mods are at "/mods".
-- mod configs are at "/mod_cfgs".
 - libraries that get used by the mods are at "/libs".
-- old sabers (before Qosmetics) get copied to "/sabers".
-- replays from the replay mod (one questReplayFileForQuestDontTryOnPcAlsoPinkEraAndLillieAreCuteBtwWilliamGay file per difficulty/song; and no I'm not joking, this is the real file extension) are at "/replays".
-- sounds from the Quest Sounds mod are at "/sounds".
 - Play time, scores, Player Name, etc. are in the file "/PlayerData.dat". This file must get copied if you want to keep your Scores when you Update.
 - your Avatar is in the file "/AvatarData.dat".
 - Player Settings, room offset, activated modifiers, custom colors, etc. are in the file "/settings.cfg".
 - your Leaderboards (party mode) are in those two files: "/LocalLeaderboards.dat" and "/LocalDailyLeaderboards.dat".
 it is **NOT** reccomended to do a game data backup with SideQuest UNLESS you are knowing what you do. since such a backup restores old libraries and mods. so you have to press quick fix in the tools tab of BMBF if your Beat Saber crashes with no mods activated.
+## ModData folder
+The ModData folder is at "/sdcard/ModData/com.beatgames.beatsaber". I'll be saying the folder structure from this folder.
+In the it most things data that is retained between launches of the game is stored.
+- Configs of Mods are at "/Configs"
+- Data for mods is at "/Mods"
+- Songs are at "/Mods/SongLoader/CustomLevels"
+- Playlists are in the BPList format in "/Mods/PlaylistManager/Playlists"
+- Qosmetics are in the respective folders in "/Mods/Qosmetics"
+- Replays are in "/Mods/Replay/replays"
+- QuestSounds Sounds are in "/Mods/QuestSounds/sounds"
 ## BMBFData Folder
 In your BMBFData folder at "/sdcard/BMBFData" are all BMBF related things.
 - all currently installed (not neccessarily activated) mods are at "/Mods".
 - all Playlist Covers are at "/Playlists".
-- all your Songs (even some that didn't delete properly) are at "/CustomSongs".
 - unmodded Beat Saber apk at "/Backups/beatsaber-unmodded.apk".
 - modded Beat Saber apk (isn't used anymore if my research is right. DON'T USE IT) is at "/Backups/beatsaber-modded-donotuse.apk".
 - Player Data Backup of unmodded Beat Saber at "/Backups/PlayerData.dat".
-- I'm not sure about that one but it seems to be to load the songs into Beat Saber "/BeatSaberAssets".
-- Beat Saber Knowns (SongIDs and Level Packs that are built in Beat Saber; gets redownloaded at BMBF startup) "/beatsaber-knowns.json" and https://github.com/BMBF/resources/blob/master/assets/beatsaber-knowns.json .
+- Beat Saber Knowns (SongIDs and Level Packs that are built in Beat Saber; gets redownloaded at BMBF startup; might not exist anymore) "/beatsaber-knowns.json" and https://github.com/BMBF/resources/blob/master/assets/beatsaber-knowns.json .
 - BMBF Config at "/config.json" (this is a "uncomplete" version of the config) and at "http://[IP of your Quest]:50000/host/beatsaber/config" (json; always the most recent one).
 - Core Mods (mods that install by themselves when BMBF starts up; gets redownloaded every start) at "/core-mods.json" and https://github.com/BMBF/resources/blob/master/com.beatgames.beatsaber/core-mods.json .
 - Files that automatically install (via web inteface) at "/extensions.json" and https://github.com/BMBF/resources/blob/master/assets/extensions.json .
@@ -58,6 +64,7 @@ You can always read the api endpoints [here](https://github.com/sidequestlegend/
 - BMBF config "/beatsaber/config" (GET and PUT)
 - get Song cover "/beatsaber/song/cover?songid=[SongID]" (get image) (GET)
 - get Playlist Cover "/beatsaber/playlist/cover?playlistid=[PlaylistID]" (GET)
+- set Playlist Cover "/beatsaber/playlist/cover?playlistid=[PlaylistID]" (POST)
 - get Mod Cover "/beatsaber/mod/cover?modid=[ModID]" (GET)
 - upload a file (upload box) "/beatsaber/upload?overwrite" (POST)
 - commit config (sync to Beat Saber) "/beatsaber/commitconfig" (POST)
