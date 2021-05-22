@@ -94,6 +94,9 @@ The program was unable to get your APK Version or APK package name. This is ofte
 #### `INSTALL_FAILED_VERSION_DOWNGRADE` on Sidequest or ADB
 This means you have a version of your app installed which is newer than the one you want to install. Simply uninstall your app before trying to install the downgraded apk (Note: without creating an Game Data Backup in the apps section of Sidequest first you may loose game progress)
 
+#### `Downgraded APK does not exist. Aborting.`
+You used Auto pull and the apk was pulled. But once APK Downgrader tried to downgrade the APK some error happened. Usually another error should be above this one explaining what happened.
+
 
 ## How does it work?
 a) It XORs the 2 apks to get the differences. Then it just XORs your apk with the downgrading file and you get a downgraded apk without ever downloading it's code. For more info read [this wikipedia article](https://en.wikipedia.org/wiki/XOR_gate) as it's based on XOR (**Note:** this method may contain a small amount of game code. e. g. Beat Saber 1.15.0 to 1.13.2 contains `8.765.543` bytes of code scattered around the downgrade file. The total size is `579.562.808` bytes (`~1,5124 %`)).
