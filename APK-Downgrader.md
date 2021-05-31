@@ -116,6 +116,9 @@ Be sure to read [the instructions to downgrade and add the files](#usage) first
 Btw don't forget: You can downgrade an downgraded APK as well (e.g. downgrade from BS 1.15.0 t0 BS 1.14.0 and then from BS 1.14.0 to 1.12.1)
 You can also see the supported versions in the program.
 ### Beat Saber (`com.beatgames.beatsaber`)
+- 1.16.1 (SHA256 `c7ef640d52452cb7d6f0d3f7754e3498b6038b8c67dcba5370cc58ecc220fe74`) to 1.13.2 (SHA256 `cb3157ada1c97e496549ff902b20178f68d803dedd441b5b98c15f6dc3929240`)
+- 1.16.0 (SHA256 `f4630fdd485467aa907b4d86f0854cebd04625cf572e96143c48395b64aaf2c2`) to 1.13.2 (SHA256 `cb3157ada1c97e496549ff902b20178f68d803dedd441b5b98c15f6dc3929240`)
+- 1.16.0 (SHA256 `f4630fdd485467aa907b4d86f0854cebd04625cf572e96143c48395b64aaf2c2`) to 1.15.0 (SHA256 `0322e433369e45f793f2a90a6183a77eb7f85954384e7bd018c11001db03293d`)
 - 1.15.0 (SHA256 `0322e433369e45f793f2a90a6183a77eb7f85954384e7bd018c11001db03293d`) to 1.14.0 (SHA256 `dfa40268dad7f13cae15c66948f5714cb0f407aedb88387e06a873acf3aaa74f`)
 - 1.15.0 (SHA256 `0322e433369e45f793f2a90a6183a77eb7f85954384e7bd018c11001db03293d`) to 1.13.2 (SHA256 `cb3157ada1c97e496549ff902b20178f68d803dedd441b5b98c15f6dc3929240`)
 - 1.15.0 (SHA256 `0322e433369e45f793f2a90a6183a77eb7f85954384e7bd018c11001db03293d`) to 1.13.0 (SHA256 `3c72b3c724e9eaed5f1d197ba27968faa0c84af9e77129aea2abcbbababff23d`)
