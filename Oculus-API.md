@@ -1,7 +1,7 @@
 # Oculus API
 Kinda a documentation for the Oculus GraphQL API
 
-## Tabel of contents
+## Table of contents
 - [Basics](#basics)
    - [How do I request something](#how-do-i-request-something)
    - [How can I find doc_id's](#how-can-i-find-doc_ids)
