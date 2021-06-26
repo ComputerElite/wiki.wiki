@@ -157,7 +157,7 @@ To download an app simply use `ovr-platform-util.exe download-rift-build -b [bui
 You can use [Rift downgrader](https://github.com/ComputerElite/Rift-downgrader) if you want some kind of UI
 
 ## Credit
-- some API Endpoints found: Lillie, ComputerElite
+- API Endpoints found: Lillie, ComputerElite
 - API found: nyamimi
 
 ## Writers
