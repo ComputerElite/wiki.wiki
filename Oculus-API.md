@@ -1,4 +1,4 @@
-# Oculus API
+# Oculus API Documentation (Unofficial)
 Kinda a documentation for the Oculus GraphQL API
 
 ## Table of contents
@@ -142,7 +142,9 @@ Binaries contain version, version_code, create_data, binary id and aditionally m
 ## Downloading apps
 ### Quest apps via link
 For quest apps it's as simple as getting the binaries id and opening `https://securecdn.oculus.com/binaries/download/?id=appId`
-additionally you may add `&access_token=yourAccessToken` to authenticate downloads without cookies
+additionally you may add `&access_token=yourAccessToken` to authenticate downloads without cookies.
+
+You can also use [this site](https://computerelite.github.io/tools/Oculus/AppVersions.html) to browse and download apps
 
 ### Quest apps via command line
 Download [ovr platform util](https://developer.oculus.com/distribute/publish-reference-platform-command-line-utility/).
@@ -150,7 +152,9 @@ Then use `ovr-platform-util.exe download-mobile-build -b [buildId] -d [Directory
 
 ### Rift Apps
 I do not know how to download rift apps yourself. However Oculus has their own tool which you [can download here](https://developer.oculus.com/distribute/publish-reference-platform-command-line-utility/).
-To download an app simply use `ovr-platform-util.exe download-rift-build -b [buildId] -d [Directory] -t [yourToken]` (The token may not need to get provided if you don't have 2FA enabled on your Oculus account which is enabled on most)
+To download an app simply use `ovr-platform-util.exe download-rift-build -b [buildId] -d [Directory] -t [yourToken]` (The token may not need to get provided if you don't have 2FA enabled on your Oculus account which is enabled on most).
+
+You can use [Rift downgrader](https://github.com/ComputerElite/Rift-downgrader) if you want some kind of UI
 
 ## Credit
 - some API Endpoints found: Lillie, ComputerElite
