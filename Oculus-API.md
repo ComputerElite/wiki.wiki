@@ -30,7 +30,7 @@ Kinda a documentation for the Oculus GraphQL API
 The location of Oculus GraphQL api is at https://graph.oculus.com/graphql. A post request with the parameters as xhr form or queryString (basically the same) will execute the request.
 ### How do I request something
 Every request has 3 primary fields:
-- `access_token` for your access token (`OC|1317831034909742|` is the one for oculus store. For requests with e. g. personal info you'll need [your own access token](https://computerelite.github.io/tools/Oculus/ObtainToken.html))
+- `access_token` for your access token (`OC|752908224809889|` is the one for oculus store. For requests with e. g. personal info you'll need [your own access token](https://computerelite.github.io/tools/Oculus/ObtainToken.html))
 - `variables` for all the request variables which can be stuff like query parameter, app id, ... it's in the Json format for Oculus
 - `doc_id` which tells oculus which data you want. More on that later
 Then simply create a post request to https://graph.oculus.com/graphql.
@@ -48,7 +48,7 @@ https://graph.oculus.com/graphql
 ```
 body:
 ```
-access_token=OC|1317831034909742|&variables={"query":"YourQuery","hmdType":"MONTEREY","firstSearchResultItems":100}&doc_id=4446310405385365
+access_token=OC|1317831034909742|&variables={"query":"YourQuery","hmdType":"MONTEREY","firstSearchResultItems":100}&doc_id=2983924295012880
 ```
 
 ### How can I find doc_id's
@@ -75,7 +75,7 @@ Atm there are 3 headset types (often as `hmdType` in variables of request). I wi
 On many things oculus returns a cursor which is a id for the current entry. You may be able to get every entry after this cursor by adding `sectionCursor` to the variables of your request with the value of the cursor. Then specify how many items you want via the appropriate parameter.
 
 ### Store search
-- `doc_id`: `4446310405385365`
+- `doc_id`: `2983924295012880`
 - `variables`: `{"query":"YourQuery","hmdType":"MONTEREY","firstSearchResultItems":100}`
 
 `query`: well your query in the store
@@ -115,6 +115,7 @@ Gives you the latest version of an app in all release channels
 `applicationID`: Id of the app you want the release channels from
 
 ### Get releases of release channel
+You have to be able to see them in dev dashboard to access
 - `doc_id`: `3973666182694273`
 - `variables`: `{"releaseChannelID":"releaseChannelId"}`
 
