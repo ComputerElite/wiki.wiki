@@ -34,6 +34,7 @@ Every request has 3 primary fields:
 - `variables` for all the request variables which can be stuff like query parameter, app id, ... it's in the Json format for Oculus
 - `doc_id` which tells oculus which data you want. More on that later
 Then simply create a post request to https://graph.oculus.com/graphql.
+Additionally you must have one header: `TE: Trailers`
 Examples:
 
 
