@@ -349,7 +349,7 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 This will transfer your Songs from your Quest to your PC or from your PC to your Quest
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Quest Song Utilities". Then press "Transfer song library", follow the instructions and wait a few minutes until it finished. (ignore not responding)
 
-**Note: No Songs get restored. Be sure that you have all Songs that you had when you made the Backup.**
+
 #### How to make BPLists from your Playlists
 Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Quest Song Utilities". Then click "Load Playlists". Then choose the Playlist you want and click "Make BPList". It'll save a .bplist file in the BPLists folder. 
 <br/>
