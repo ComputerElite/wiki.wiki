@@ -436,9 +436,6 @@ bm://support/resetassets (executes reset assets in BMBF)
    - [BeastSaber Team with BeastSaber](https://bsaber.com/) (A place for articles, songs, playlists and more)
    - [All amazing modelers on Qosmetics](https://discord.gg/qosmetics) (All modelers which made the models in the Qosmetics section)
    - [SkyStudioApps](https://skystudioapps.com/) with [BS Viewer](https://skystudioapps.com/bs-viewer/) (Lets you view Beat Saber maps in your Browser)
-
-## What does it do
-pull and push files; uninstall and install Beat Saber; Downlaod BMBF; Install BMBF and uninstall BMBF; Upload Songs and Mods to the BMBF Web Interface; Download Songs and Mods from Discord/BeatSaver; open the Web Browser; make BPLists; Change Registry (controlable by UAC); Make Custom Protocols; Change Mod configs
 ## Support
 #### [Error Codes](https://github.com/ComputerElite/wiki/wiki/Error-Codes)
 
