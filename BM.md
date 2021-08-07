@@ -410,7 +410,7 @@ bm://support/resetassets (executes reset assets in BMBF)
 - [Sc2ad](https://github.com/sc2ad) (made automatic modding possible)
 
 - Used services
-   - [Jellyfish with BeatSaver](https://beatsaver.com/) (Public song distributin service)
+   - [Top_Cat with BeatSaver](https://beatsaver.com/) (Public song distribution service)
    - [ScoreSaber Team](https://scoresaber.com/faq) with [ScoreSaber](https://new.scoresaber.com) (Leaderboards for Custom Songs)
    - [QuestBoard Team with QuestBoard](https://www.questmodding.com/) (Quest mods and more)
    - [BeastSaber Team with BeastSaber](https://bsaber.com/) (A place for articles, songs, playlists and more)
