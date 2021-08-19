@@ -99,6 +99,8 @@ You can always read the api endpoints [here](https://github.com/sidequestlegend/
 - syncsaber info "/beatsaber/sync" (GET and POST)
 - get local BMBF version "/version/local" (GET)
 - get latest version (entry 0 from https://bmbf.dev/stable/json) "/version/latest" (GET)
+- Disable all mods and delete all mod SO files from the modloader directories "/mod/uninstallmods" (POST)
+- Remove all mods "/mod/yeetmods" (POST)
 ## Examples for request
 QuestIP is the IP of the Quest as a String
 ```csharp
