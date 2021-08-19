@@ -401,8 +401,6 @@ bm://bbbu/restore/[Backup Name] (Selects the Backup in BBBU if it exists)
 
 bm://support/quickfix (executes a quick fix in BMBF)
 
-bm://support/resetassets (executes reset assets in BMBF)
-
 ## Credits
 - [ComputerElite](https://github.com/ComputerElite) (They guy that made the program from ground up based on his other projects)
 - [Bunny83](https://github.com/Bunny83) with [SimpleJSON.cs](https://github.com/Bunny83/SimpleJSON/blob/master/SimpleJSON.cs)
