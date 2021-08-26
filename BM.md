@@ -56,7 +56,7 @@ The utility to install songs, install mods, install/update BMBF, install HitSoun
 
 ### Main Menu
 
-![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main10.png)
+![Main](https://github.com/ComputerElite/wiki/blob/main/BM/Main11.png)
 
 1. Output Box
 2. Quest IP textBox
@@ -72,6 +72,7 @@ The utility to install songs, install mods, install/update BMBF, install HitSoun
 12. Opens the Qosmetics Window
 13. Opens the Playlist Editor
 14. Opens the Settings.
+15. Uploads a file to BMBF which you select
 
 #### Install/Update BMBF
 Connect your Quest to your PC with a USB Cable and open "BMBF Manager.exe". Make sure you have Beat Saber and have at least opened it once. Then hit "Update/Install BMBF". Read the pop ups carefully and follow them.. After it has finished you are ready to go.
