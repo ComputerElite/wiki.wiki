@@ -272,7 +272,7 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 You can move your songs with the buttons in the middle. Switch Playlist and move your songs.
 
 #### Delete Songs
-Select the song you want to delete and click the "delete song" button in the middle.
+Select the song you want to delete and click the "remove song" button in the middle.
 
 #### Create new Playlist
 Type a Playlist name in the corresponding text box and then hit "Create new Playlist".
