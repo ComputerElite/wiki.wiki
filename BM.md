@@ -223,7 +223,7 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 </br>
 
 ### Playlist Editor
-![Playlist Editor](https://github.com/ComputerElite/wiki/blob/main/BM/PlaylistEditor3.png)
+![Playlist Editor](https://github.com/ComputerElite/wiki/blob/main/BM/PlaylistEditor4.png)
 
 1. Output Box
 2. Box to put in your Quests IP
@@ -249,9 +249,9 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 22. Sort 31. by Mapper
 23. Song list of selected Playlist
 24. Add all songs from. 32 to 23.
-25. Add selected song of 32. to 23.
+25. Add selected song of 32. to 23. (left arrow key)
 26. Remove all songs from 23.
-27. Remove selected song from 23.
+27. Remove selected song from 23. (right arrow key)
 28. Show selected song of 23. on [BeastSaber](https://bsaber.com)
 29. Show selected song of 23. on [BeatSaver](https://beatsaver.com)
 30. Search selected song of 23. on [ScoreSaber](https://new.scoresaber.com)
@@ -265,8 +265,11 @@ Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automa
 38. Artist of selected song in 23.
 39. Mapper of selected song in 23.
 40. ID of selected song in 23.
+41. Deletes the selected song in 31. (delete key)
 
 **FOR ALL:** Open "BMBF Manager.exe", put in your Quests IP (if it hasn't picked it up automatically) and click "Playlist Editor". Then click "Load Playlists" if your Playlists aren't already loaded. The left Playlist is the one that's in BMBF and the right one is to put your songs when switching Playlists. Please check at the top of the page to see a description for each button. Press "Save Playlists" to commit your changes to BMBF.
+
+You can select multiple entries with ctrl + clicking. This will execute (almost) every operation on every selected song.
 
 #### Edit Playlists
 You can move your songs with the buttons in the middle. Switch Playlist and move your songs.
