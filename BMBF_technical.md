@@ -21,7 +21,8 @@ In the it data is retained between launches of the game but not reinstalls.
 - your Avatar is in the file "/AvatarData.dat".
 - Player Settings, room offset, activated modifiers, custom colors, etc. are in the file "/settings.cfg".
 - your Leaderboards (party mode) are in those two files: "/LocalLeaderboards.dat" and "/LocalDailyLeaderboards.dat".
-it is **NOT** reccomended to do a game data backup with SideQuest UNLESS you are knowing what you do. since such a backup restores old libraries and mods. so you have to press quick fix in the tools tab of BMBF if your Beat Saber crashes with no mods activated.
+
+It is **NOT** reccomended to do a game data backup with SideQuest UNLESS you are knowing what you do. since such a backup restores old libraries and mods. so you have to press quick fix in the tools tab of BMBF if your Beat Saber crashes with no mods activated.
 ## ModData folder
 The ModData folder is at "/sdcard/ModData/com.beatgames.beatsaber". I'll be saying the folder structure from this folder.
 In the it most things data that is retained between launches of the game is stored.
