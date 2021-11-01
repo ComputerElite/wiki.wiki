@@ -43,7 +43,7 @@ Examples:
 https://graph.oculus.com/graphql?access_token=OC|1317831034909742|&variables={"query":"YourQuery","hmdType":"MONTEREY","firstSearchResultItems":100}&doc_id=4446310405385365
 ```
 
-**b) or Request with body to**
+**b) or POST Request with body to**
 ```
 https://graph.oculus.com/graphql
 ```
@@ -53,7 +53,7 @@ access_token=OC|1317831034909742|&variables={"query":"YourQuery","hmdType":"MONT
 ```
 
 ### How can I find doc_id's
-The easiest way to do it is to use developer tools in your browser on the oculus site. Simply go to the network tab and check there.
+The easiest way to do it is to use developer tools in your browser on the oculus site or in the oculus client (ctrl + shift + i). Simply go to the network tab and check there.
 I'll talk about some doc_id's here as well.
 
 ## Requests
@@ -130,6 +130,21 @@ You have to be able to see them in dev dashboard to access
 
 `sectionItemCount`: How many items to return
 
+### Search persons by name
+- `doc_id`: `2986806564694319`
+- `variables`: `{"query_data":{"query_string":"username","search_mode":"ID"}}`
+
+`query_string`: Username of the person you want to search.
+
+Returns an Array of results with username and oculus id.
+
+### Get Oculus User info
+- `doc_id`: `2698974433493157`
+- `variables`: `{"userId":"103242324731393"}`
+
+- `userId`: OculusID of the user
+
+Returns things as user alias, profile picture and presence
 
 ## Object types
 ### Ids
