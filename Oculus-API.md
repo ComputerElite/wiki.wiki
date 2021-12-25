@@ -1,5 +1,6 @@
 # Oculus API Documentation (Unofficial)
 Kinda a documentation for the Oculus GraphQL API
+**This documentation recieves updates really slowly. For a better documentation check my Project [OculusGraphQLApiLib](https://github.com/ComputerElite/OculusGraphQLApiLib) out**
 
 ## Table of contents
 - [Basics](#basics)
