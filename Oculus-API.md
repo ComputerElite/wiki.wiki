@@ -70,8 +70,13 @@ So far Oculus does not seem to rate limit anyone. However there are maximal amou
 Atm there are 3 headset types (often as `hmdType` in variables of request). I will not write them down below in the list of the requests:
 
 - `RIFT` for Rift
+- `LAGUNA` for Rift S
 - `MONTEREY` for Quest
 - `HOLLYWOOD` for Quest 2
+- `PACIFIC` for Go
+- `GEARVR` for Gear VR
+
+see https://github.com/ComputerElite/OculusGraphQLApiLib/blob/64300156df2ca07e4c3e5f2ac78ab6b04f702335/OculusGraphQLApiLib/GraphQL/Headset.cs#L9
 
 #### Ranges
 On many things oculus returns a cursor which is a id for the current entry. You may be able to get every entry after this cursor by adding `sectionCursor` to the variables of your request with the value of the cursor. Then specify how many items you want via the appropriate parameter.
@@ -165,14 +170,13 @@ additionally you may add `&access_token=yourAccessToken` to authenticate downloa
 You can also use [this site](https://computerelite.github.io/tools/Oculus/AppVersions.html) to browse and download apps
 
 ### Quest apps via command line
-Download [ovr platform util](https://developer.oculus.com/distribute/publish-reference-platform-command-line-utility/).
-Then use `ovr-platform-util.exe download-mobile-build -b [buildId] -d [Directory] -t [yourToken]` (The token may not need to get provided if you don't have 2FA enabled on your Oculus account which is enabled on most)
+Use [Oculus downgrader](https://github.com/ComputerElite/Oculus-downgrader).
+
+### Rift app download function
+Written in C#: https://github.com/ComputerElite/OculusGraphQLApiLib/blob/64300156df2ca07e4c3e5f2ac78ab6b04f702335/OculusGraphQLApiLib/Game/GameDownloader.cs#L30
 
 ### Rift Apps
-I do not know how to download rift apps yourself. However Oculus has their own tool which you [can download here](https://developer.oculus.com/distribute/publish-reference-platform-command-line-utility/).
-To download an app simply use `ovr-platform-util.exe download-rift-build -b [buildId] -d [Directory] -t [yourToken]` (The token may not need to get provided if you don't have 2FA enabled on your Oculus account which is enabled on most).
-
-You can use [Rift downgrader](https://github.com/ComputerElite/Rift-downgrader) if you want some kind of UI
+Use [Oculus downgrader](https://github.com/ComputerElite/Oculus-downgrader).
 
 ## Credit
 - API Endpoints found: Lillie, ComputerElite
